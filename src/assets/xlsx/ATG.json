@@ -1,0 +1,100 @@
+[
+  {
+    "Stage": "Autophagy initiation",
+    "ATG_Common_Name": "ATG1",
+    "Mammalian_Standardized_Gene_Names": "ULK1, ULK2",
+    "Pfam_Notes": "PF00069",
+    "Core_Function": "Complex kinase that integrates mTOR/AMPK signaling."
+  },
+  {
+    "Stage": "Autophagy initiation",
+    "ATG_Common_Name": "ATG13",
+    "Mammalian_Standardized_Gene_Names": "ATG13",
+    "Pfam_Notes": "PF10033",
+    "Core_Function": "Scaffolding protein of the ULK1 complex that regulates autophagy initiation."
+  },
+  {
+    "Stage": "Autophagy initiation",
+    "ATG_Common_Name": "ATG20",
+    "Mammalian_Standardized_Gene_Names": "WIPI1, WIPI2",
+    "Pfam_Notes": "PF00787",
+    "Core_Function": "Forms a complex with ATG24 to help recognize and transport specific autophagic cargoes."
+  },
+  {
+    "Stage": "Autophagy initiation",
+    "ATG_Common_Name": "ATG14",
+    "Mammalian_Standardized_Gene_Names": "ATG14",
+    "Pfam_Notes": "-",
+    "Core_Function": "PI3KC3 complex subunits that target autophagosome nucleation sites."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG3",
+    "Mammalian_Standardized_Gene_Names": "ATG3",
+    "Pfam_Notes": "PF00069",
+    "Core_Function": "E2 ubiquitin-conjugating enzyme, mediates LC3 lipidation (ATG7-dependent)."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG4",
+    "Mammalian_Standardized_Gene_Names": "ATG4A, ATG4B, ATG4C, ATG4D",
+    "Pfam_Notes": "PF00792",
+    "Core_Function": "Protease that cleaves the LC3 precursor to generate active LC3-I."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG5",
+    "Mammalian_Standardized_Gene_Names": "ATG5",
+    "Pfam_Notes": "PF03416",
+    "Core_Function": "Core component of ATG12-ATG5-ATG16L1 complex, involved in autophagosome membrane formation."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG7",
+    "Mammalian_Standardized_Gene_Names": "ATG7",
+    "Pfam_Notes": "-",
+    "Core_Function": "E1 ubiquitin-activating enzyme, activates ATG12 and LC3 coupling."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG10",
+    "Mammalian_Standardized_Gene_Names": "ATG10",
+    "Pfam_Notes": "PF00899",
+    "Core_Function": "Catalytic ATG12–ATG5 binding in autophagosome synthesis."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG12",
+    "Mammalian_Standardized_Gene_Names": "ATG12",
+    "Pfam_Notes": "PF02991",
+    "Core_Function": "Ubiquitin-like covalent binding to ATG5 to form ATG12–ATG5–ATG16 complexes."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG16",
+    "Mammalian_Standardized_Gene_Names": "ATG16L1, ATG16L2",
+    "Pfam_Notes": "PF04106",
+    "Core_Function": "Autophagosome membrane-bound, lipidated LC3."
+  },
+  {
+    "Stage": "Vesicle maturation",
+    "ATG_Common_Name": "ATG21",
+    "Mammalian_Standardized_Gene_Names": "WIPI1, WIPI2",
+    "Pfam_Notes": "PF03987",
+    "Core_Function": "Binding of WIPI2b protein is involved in autophagosomal membrane formation."
+  },
+  {
+    "Stage": "vesicle rupture",
+    "ATG_Common_Name": "ATG15",
+    "Mammalian_Standardized_Gene_Names": "ATG15",
+    "Pfam_Notes": "PF13329",
+    "Core_Function": "Hydrolyzed membrane phospholipids promote degradation of autophagosome contents."
+  },
+  {
+    "Stage": "vesicle rupture",
+    "ATG_Common_Name": "ATG19",
+    "Mammalian_Standardized_Gene_Names": "ATG19",
+    "Pfam_Notes": "PF10377",
+    "Core_Function": "Specifically recognizes target proteins and mediates their degradation."
+  }
+]

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yxn.data.dao.DrugCancerInfoDao">
+
+  <!-- 将数据库列与实体类字段映射 -->
+  <resultMap id="DrugCancerInfoMap" type="com.yxn.data.entity.DrugCancerInfo">
+    <result property="product" column="Product"/>
+    <result property="ema" column="EMA"/>
+    <result property="fda" column="FDA"/>
+    <result property="en" column="EN"/>
+    <result property="other" column="Other"/>
+    <result property="who" column="WHO"/>
+    <result property="year" column="Year"/>
+    <result property="generic" column="Generic"/>
+    <result property="drugBankId" column="DrugBank_ID"/>
+    <result property="atc" column="ATC"/>
+    <result property="chembl" column="ChEMBL"/>
+    <result property="indications" column="Indications"/>
+    <result property="targets" column="Targets"/>
+    <result property="lastUpdate" column="Last_Update"/>
+    <result property="f15" column="f15"/>
+  </resultMap>
+
+  <!-- 根据 DrugBank_ID 查询 -->
+  <select id="findByDrugBankId" parameterType="string" resultMap="DrugCancerInfoMap">
+    SELECT
+      Product,
+      DrugBank_ID,
+      Indications,
+      Targets,
+      Last_Update
+    FROM
+      cancerdrugdb
+    WHERE
+      DrugBank_ID = #{drugBankId}
+  </select>
+
+</mapper>

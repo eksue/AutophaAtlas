@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yxn.data.dao.ARGsDao">
+
+
+<!--  #colum 映射到数据库里的列名-->
+  <resultMap id="ARGsMap" type="com.yxn.data.entity.ARGs">
+    <result property="Symbol" column="Symbol" jdbcType="VARCHAR"/>
+    <result property="Ensembl_ID" column="Ensembl_ID" jdbcType="VARCHAR"/>
+    <result property="Molecule_Activity" column="Molecule_Activity" jdbcType="VARCHAR"/>
+    <result property="Effect_on" column="Effect_on" jdbcType="VARCHAR"/>
+    <result property="Disease_or_Function" column="Disease_or_Function" jdbcType="VARCHAR"/>
+    <result property="Mutation_evidence" column="Mutation_evidence" jdbcType="VARCHAR"/>
+    <result property="Biomarker_Application" column="Biomarker_Application" jdbcType="VARCHAR"/>
+    <result property="Species_Evidence" column="Species_Evidence" jdbcType="VARCHAR"/>
+    <result property="Drug_target_evidence" column="Drug_target_evidence" jdbcType="VARCHAR"/>
+    <result property="Expression_evidence" column="Expression_evidence" jdbcType="VARCHAR"/>
+    <result property="Causal_or_Correlated" column="Causal_or_Correlated" jdbcType="VARCHAR"/>
+    <result property="PMID" column="PMID" jdbcType="VARCHAR"/>
+    <result property="Reference" column="Reference" jdbcType="VARCHAR"/>
+    <result property="PAHSE" column="PAHSE" jdbcType="VARCHAR"/>
+    <result property="ANNOTATION" column="ANNOTATION" jdbcType="VARCHAR"/>
+    <result property="CORE_GENE" column="CORE_GENE" jdbcType="VARCHAR"/>
+
+  </resultMap>
+
+<!--这边all只查询表格里现在显示的内容-->
+
+  <select id="ARGQueryAll" resultMap="ARGsMap">
+    select
+      Symbol,Ensembl_ID,Mutation_evidence,Species_Evidence,PAHSE,ANNOTATION,CORE_GENE
+    from ARGs
+  </select>
+
+  <select id="ARGGeneallGene" resultMap="ARGsMap">
+    SELECT  DISTINCT Symbol FROM `args`
+  </select>
+
+  <select id="ARGQuerySpecies" resultMap="ARGsMap">
+    select
+      Symbol,Ensembl_ID,Molecule_Activity,Disease_or_Function,Species_Evidence,PMID,PAHSE,ANNOTATION,CORE_GENE
+    from ARGs
+    where Species_Evidence = #{Species}
+  </select>
+
+  <select id="ARGGeneAllHOMOGene" resultMap="ARGsMap">
+    select
+      Symbol
+    from ARGs
+    where Species_Evidence = 'Homo sapiens' and PAHSE != '/'
+  </select>
+
+  <select id="ARGQueryGene" resultMap="ARGsMap">
+    select *
+    from ARGs
+    where Symbol = #{gene}
+  </select>
+
+  <select id="findBySymbolAndSpecies" resultMap="ARGsMap">
+    select * from ARGs
+    where Symbol = #{oldSymbol} and Species_Evidence = #{speciesEvidence}
+  </select>
+
+  <update id="updateGeneInfo">
+    update ARGs
+    set Symbol = #{newSymbol}, Ensembl_ID = #{newEnsemblId}
+    where Symbol = #{oldSymbol} and Species_Evidence = #{speciesEvidence}
+  </update>
+</mapper>
+

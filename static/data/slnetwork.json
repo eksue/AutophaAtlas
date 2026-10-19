@@ -1,0 +1,1570 @@
+{
+    "RECORDS": [
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RFC3",
+            "GEMINIsensitive": "-1.5056",
+            "Cellline": "HeLa-S3"
+        },
+        {
+            "GeneA": "ABL1",
+            "GeneB": "CCNH",
+            "GEMINIsensitive": "-1.3777",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "ACTR8",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.9634",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "BLM",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-3.0151",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CDK7",
+            "GeneB": "HSF1",
+            "GEMINIsensitive": "-1.0457",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CDK9",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.4416",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "CHEK2",
+            "GEMINIsensitive": "-1.7433",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "COPS8",
+            "GEMINIsensitive": "-1.71",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "FAM35A",
+            "GEMINIsensitive": "-3.0306",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "HUS1",
+            "GEMINIsensitive": "-1.2097",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "ING3",
+            "GEMINIsensitive": "-3.4467",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "INO80B",
+            "GEMINIsensitive": "-2.4216",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "POLD3",
+            "GEMINIsensitive": "-1.6285",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "POLR2B",
+            "GEMINIsensitive": "-1.9176",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RAD9A",
+            "GEMINIsensitive": "-1.1466",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RAD9B",
+            "GEMINIsensitive": "-2.1913",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RFC3",
+            "GEMINIsensitive": "-1.3835",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RNF113A",
+            "GEMINIsensitive": "-1.2645",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SHFM1",
+            "GEMINIsensitive": "-2.3628",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TIMELESS",
+            "GEMINIsensitive": "-1.4025",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TOP3A",
+            "GEMINIsensitive": "-1.5055",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TRIM25",
+            "GEMINIsensitive": "-1.0154",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "VPS72",
+            "GEMINIsensitive": "-2.0728",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "DDX1",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.3576",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "ERCC2",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.9809",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "FANCF",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.1758",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "MCM4",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-2.5942",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "POLN",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2659",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "PPP4C",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1352",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "PPP4R2",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.9637",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "RAD51",
+            "GEMINIsensitive": "-1.5513",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.6996",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "RAD1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.8175",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "RBM17",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.1655",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "RFC2",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.8058",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "RNF8",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.3607",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "SFPQ",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.4751",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "TOP3A",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3787",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "UVSSA",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.4694",
+            "Cellline": "K562"
+        },
+        {
+            "GeneA": "ABL1",
+            "GeneB": "CCNH",
+            "GEMINIsensitive": "-1.5064",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ABL1",
+            "GeneB": "MCM7",
+            "GEMINIsensitive": "-1.2693",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ABL1",
+            "GeneB": "PCNA",
+            "GEMINIsensitive": "-1.2285",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ABL1",
+            "GeneB": "RFC2",
+            "GEMINIsensitive": "-1.0858",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ABL1",
+            "GeneB": "SHFM1",
+            "GEMINIsensitive": "-1.1708",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ACTR5",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.4164",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ACTR5",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.0842",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ACTR8",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.8074",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "APEX2",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.089",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "APTX",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1084",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "AQR",
+            "GeneB": "CDKN2D",
+            "GEMINIsensitive": "-1.1133",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ATRIP",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-2.6522",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ATRX",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.8595",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "AUNIP",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2035",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "BARD1",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.2907",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "BARD1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.4684",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "BLM",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.7163",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "BRCA2",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-2.6112",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "BRCA2",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.4774",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "BRD8",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1817",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "C12orf5",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2569",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "C7orf49",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.086",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CCNH",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.0012",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CCNH",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.7687",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDK1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2166",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDK7",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.0193",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDK7",
+            "GeneB": "HSF1",
+            "GEMINIsensitive": "-1.5686",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDK7",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.6438",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDK7",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.9054",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDK9",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.5782",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDKN2D",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.0417",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CDKN2D",
+            "GeneB": "RUVBL1",
+            "GEMINIsensitive": "-1.1099",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CEBPG",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.0587",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHAF1A",
+            "GeneB": "CHEK1",
+            "GEMINIsensitive": "-1.0764",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHAF1A",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0348",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHAF1B",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.1014",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHD1L",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0154",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "CHEK2",
+            "GEMINIsensitive": "-1.5673",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "COPS2",
+            "GEMINIsensitive": "-1.6444",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "COPS8",
+            "GEMINIsensitive": "-1.6608",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "CUL4A",
+            "GEMINIsensitive": "-1.1967",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "DCLRE1A",
+            "GEMINIsensitive": "-1.0648",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "DDB2",
+            "GEMINIsensitive": "-1.3438",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "DTL",
+            "GEMINIsensitive": "-1.0218",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "EME1",
+            "GEMINIsensitive": "-1.3147",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "FAM35A",
+            "GEMINIsensitive": "-1.7641",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "FANCA",
+            "GEMINIsensitive": "-1.4807",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "FANCC",
+            "GEMINIsensitive": "-1.2468",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "FANCE",
+            "GEMINIsensitive": "-1.317",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "FANCI",
+            "GEMINIsensitive": "-1.0494",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "FZR1",
+            "GEMINIsensitive": "-2.4857",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "GTF2H3",
+            "GEMINIsensitive": "-1.0843",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "GTF2H5",
+            "GEMINIsensitive": "-1.4241",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "HIST3H2A",
+            "GEMINIsensitive": "-1.1346",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "HUS1",
+            "GEMINIsensitive": "-2.0995",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "ING3",
+            "GEMINIsensitive": "-1.5054",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "INO80B",
+            "GEMINIsensitive": "-1.9274",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "INO80C",
+            "GEMINIsensitive": "-1.1348",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "ISG15",
+            "GEMINIsensitive": "-1.1911",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "LIG3",
+            "GEMINIsensitive": "-1.218",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "MCM3",
+            "GEMINIsensitive": "-1.1714",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "MNAT1",
+            "GEMINIsensitive": "-1.4283",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "MUTYH",
+            "GEMINIsensitive": "-1.2733",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "NFRKB",
+            "GEMINIsensitive": "-1.4885",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "NPLOC4",
+            "GEMINIsensitive": "-1.7037",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "PCNA",
+            "GEMINIsensitive": "-1.5337",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "POLD3",
+            "GEMINIsensitive": "-2.0844",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "POLR1B",
+            "GEMINIsensitive": "-1.122",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "POLR2B",
+            "GEMINIsensitive": "-1.8839",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "POLR2D",
+            "GEMINIsensitive": "-1.3069",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "POLR2K",
+            "GEMINIsensitive": "-1.0398",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "PPIE",
+            "GEMINIsensitive": "-1.0696",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "PPP4C",
+            "GEMINIsensitive": "-1.6267",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "PPP4R2",
+            "GEMINIsensitive": "-1.0672",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "PPP5C",
+            "GEMINIsensitive": "-1.0428",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "PSMD14",
+            "GEMINIsensitive": "-1.4239",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "PTTG1",
+            "GEMINIsensitive": "-1.4526",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RAD51",
+            "GEMINIsensitive": "-1.6464",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RAD9A",
+            "GEMINIsensitive": "-2.4447",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RAD9B",
+            "GEMINIsensitive": "-2.0854",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RCHY1",
+            "GEMINIsensitive": "-1.113",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RFC1",
+            "GEMINIsensitive": "-1.1437",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RFC2",
+            "GEMINIsensitive": "-1.108",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RFC3",
+            "GEMINIsensitive": "-1.5656",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RFC5",
+            "GEMINIsensitive": "-1.6227",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RNF113A",
+            "GEMINIsensitive": "-1.5058",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "RUVBL1",
+            "GEMINIsensitive": "-1.3399",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SETX",
+            "GEMINIsensitive": "-1.1762",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SHFM1",
+            "GEMINIsensitive": "-1.6101",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SLX1A",
+            "GEMINIsensitive": "-1.0736",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SLX4",
+            "GEMINIsensitive": "-1.0176",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SMC6",
+            "GEMINIsensitive": "-1.1493",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SMG1",
+            "GEMINIsensitive": "-1.3745",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SMUG1",
+            "GEMINIsensitive": "-1.205",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SPRTN",
+            "GEMINIsensitive": "-1.2314",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SSRP1",
+            "GEMINIsensitive": "-1.03",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SUMO1",
+            "GEMINIsensitive": "-1.6603",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "SUPT16H",
+            "GEMINIsensitive": "-1.4975",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TERF2",
+            "GEMINIsensitive": "-1.7953",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TIMELESS",
+            "GEMINIsensitive": "-1.7714",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TOP3A",
+            "GEMINIsensitive": "-3.1848",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TOPBP1",
+            "GEMINIsensitive": "-1.9598",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TRIM25",
+            "GEMINIsensitive": "-1.5936",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "TRRAP",
+            "GEMINIsensitive": "-1.119",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "UHRF1",
+            "GEMINIsensitive": "-1.4588",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.0106",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "UVRAG",
+            "GEMINIsensitive": "-1.3166",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "VPS72",
+            "GEMINIsensitive": "-1.6025",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "WDHD1",
+            "GEMINIsensitive": "-1.1916",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "WHSC1",
+            "GEMINIsensitive": "-1.3446",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "XAB2",
+            "GEMINIsensitive": "-1.3559",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK1",
+            "GeneB": "XRCC5",
+            "GEMINIsensitive": "-1.3337",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "CHEK2",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0802",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "COPS2",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.2984",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "COPS5",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3287",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "DCLRE1B",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.1829",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "DCLRE1B",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0014",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "DDX1",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.505",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "DHX9",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.0474",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "DOT1L",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.0918",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "DOT1L",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.333",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "DTL",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3509",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "EP300",
+            "GeneB": "GTF2H4",
+            "GEMINIsensitive": "-1.0679",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "EP300",
+            "GeneB": "SUPT16H",
+            "GEMINIsensitive": "-1.1719",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ERCC1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1992",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "ERCC2",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.6908",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "FANCB",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0815",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "FANCC",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3759",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "FANCF",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.7183",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "FANCG",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.4824",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "FANCM",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0064",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "FOXM1",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.0616",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "FZR1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.7965",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "GINS4",
+            "GeneB": "SIRT1",
+            "GEMINIsensitive": "-1.1157",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "GTF2H1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0093",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "GTF2H4",
+            "GeneB": "HSF1",
+            "GEMINIsensitive": "-1.0081",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "GTF2H4",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.0447",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "GTF2H5",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.7169",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "HINFP",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3167",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "HSF1",
+            "GeneB": "SHFM1",
+            "GEMINIsensitive": "-1.2012",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "HUS1",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-2.1042",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "INO80",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1703",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "INO80E",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0298",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "LIG1",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.1149",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MAD2L2",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0187",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MBTD1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3727",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MCM4",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-2.565",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MEAF6",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.1783",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MMS22L",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.4606",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MNAT1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3681",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MRE11A",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.274",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MRE11A",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.4933",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MSH4",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2258",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MUM1",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.0076",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "MUTYH",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0881",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "NFRKB",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3378",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "NPLOC4",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.7202",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PARG",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2022",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PCNA",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.9758",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PCNA",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.5083",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PIAS4",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2219",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLA1",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.1415",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLD3",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.0797",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLD3",
+            "GeneB": "SIRT6",
+            "GEMINIsensitive": "-1.0141",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLG2",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0419",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLM",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0205",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLN",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.0524",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLR1A",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.08",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLR2B",
+            "GeneB": "PRKDC",
+            "GEMINIsensitive": "-1.2285",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLR2D",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3208",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "POLR2E",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0596",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PPP4C",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.3715",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PPP4C",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.6506",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PPP4R2",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-2.17",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "PSMD14",
+            "GEMINIsensitive": "-1.2731",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "RAD51",
+            "GEMINIsensitive": "-1.5074",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "RBM17",
+            "GEMINIsensitive": "-1.0165",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "RNF8",
+            "GEMINIsensitive": "-1.0025",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "RUVBL1",
+            "GEMINIsensitive": "-1.4156",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "SFPQ",
+            "GEMINIsensitive": "-1.3896",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "TICRR",
+            "GEMINIsensitive": "-1.1591",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "TRIP13",
+            "GEMINIsensitive": "-1.1187",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "UBE2N",
+            "GEMINIsensitive": "-1.0128",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "UBE2V2",
+            "GEMINIsensitive": "-1.0265",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "UBR5",
+            "GEMINIsensitive": "-1.1377",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "UHRF1",
+            "GEMINIsensitive": "-1.0767",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.6754",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "XRCC5",
+            "GEMINIsensitive": "-1.0478",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRKDC",
+            "GeneB": "XRCC6",
+            "GEMINIsensitive": "-2.7253",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PRPF19",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.1934",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PTTG1",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.0795",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "PTTG1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.4499",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RAD1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.7875",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RBM17",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.523",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RBX1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.307",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RCHY1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1554",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RFC2",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.517",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RFWD3",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1093",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RNF8",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.5238",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RPA4",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.313",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "RUVBL1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2455",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "SFPQ",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.2301",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "SFPQ",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.5304",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "SHPRH",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0248",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "STRA13",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.244",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "SWI5",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.6533",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "TERF2",
+            "GeneB": "TP73",
+            "GEMINIsensitive": "-1.028",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "TMEM189.UBE2V1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.2186",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "TOP3A",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.6065",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "TOPBP1",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.0503",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "TP73",
+            "GeneB": "WDR70",
+            "GEMINIsensitive": "-1.1206",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "TRRAP",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1995",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "UBE2D3",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.132",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "UBE2T",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.065",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "UCHL5",
+            "GeneB": "USP10",
+            "GEMINIsensitive": "-1.2351",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "UCHL5",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.0355",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "UHRF1",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.3163",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "UNG",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.1159",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "USP10",
+            "GeneB": "ZNF830",
+            "GEMINIsensitive": "-1.2071",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "UVSSA",
+            "GeneB": "VCP",
+            "GEMINIsensitive": "-1.6605",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "VCP",
+            "GeneB": "XPC",
+            "GEMINIsensitive": "-1.234",
+            "Cellline": "RPE-1"
+        },
+        {
+            "GeneA": "VCP",
+            "GeneB": "XRCC1",
+            "GEMINIsensitive": "-1.1839",
+            "Cellline": "RPE-1"
+        }
+    ]
+}

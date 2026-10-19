@@ -1,0 +1,148 @@
+ABL1	Homo sapiens
+ABL2	Homo sapiens
+AKT2	Homo sapiens
+AKT3	Homo sapiens; Mus musculus
+AKT3	Homo sapiens; Mus musculus
+AMFR	Homo sapiens
+APP	Homo sapiens; Mus musculus; Rattus norvegicus
+ARF6	Homo sapiens
+ATG2B	Homo sapiens
+ATG4B	Homo sapiens
+ATG4C	Homo sapiens
+ATG5	Homo sapiens; Mus musculus
+ATG7	Homo sapiens; Mus musculus
+ATG9A	Homo sapiens; Mus musculus
+AURKA	Homo sapiens
+BBC3	Homo sapiens; Mus musculus
+BCL2L1	Homo sapiens; Mus musculus; Rattus norvegicus
+BCL2L11	Homo sapiens; Mus musculus; Rattus norvegicus
+BECN1	Homo sapiens; Mus musculus; Rattus norvegicus
+BIRC2	Homo sapiens
+BIRC5	Homo sapiens; Mus musculus
+BIRC6	Homo sapiens
+CAPNS1	Homo sapiens
+CAT	Homo sapiens
+CCND1	Homo sapiens; Mus musculus; Rattus norvegicus
+CDKN2A	Homo sapiens; Mus musculus
+CDKN2D	Homo sapiens
+CHEK1	Homo sapiens
+CHMP2B	Homo sapiens
+CHUK	Homo sapiens
+CLTC	Homo sapiens; Mus musculus
+COPZ1	Danio rerio
+CTNNB1	Gallus gallus; Homo sapiens; Mus musculus; Rattus norvegicus
+CXCL12	Homo sapiens; Mus musculus
+CYB5A	Homo sapiens
+DAPK3	Homo sapiens
+DEPTOR	Homo sapiens
+DICER1	Cricetulus griseus; Homo sapiens; Mus musculus
+DNM1L	Homo sapiens
+DRAM2	Homo sapiens
+E2F1	Homo sapiens; Mus musculus
+EEF2K	Homo sapiens; Mus musculus
+EIF4EBP1	Homo sapiens
+EIF4G1	Homo sapiens
+EP300	Homo sapiens; Mus musculus
+EPHB2	Homo sapiens; Mus musculus
+ERN1	Homo sapiens
+FADD	Homo sapiens; Mus musculus
+FAS	Gallus gallus; Homo sapiens; Mus musculus
+FIS1	Homo sapiens
+FN1	Gallus gallus; Homo sapiens; Mus musculus
+FUNDC1	Homo sapiens
+GAB1	Homo sapiens
+GABARAPL1	Homo sapiens
+GABBR2	Homo sapiens
+GNAI3	Homo sapiens
+GOLGA2	Rattus norvegicus
+HDAC6	Homo sapiens
+HGS	Homo sapiens
+HIVEP2	Homo sapiens
+HSP90AA1	Homo sapiens; Rattus norvegicus
+HSPG2	Homo sapiens
+IKBKB	Homo sapiens; Rattus norvegicus
+IL2	Homo sapiens
+ITGB4	Homo sapiens
+ITPR1	Homo sapiens
+KDM4A	Homo sapiens
+KDR	Homo sapiens
+LARP1	Homo sapiens
+LEPR	Homo sapiens
+LZTS1	Homo sapiens
+MAP1LC3B	Homo sapiens
+MAP2K1	Homo sapiens
+MAPK14	Homo sapiens; Mus musculus; Rattus norvegicus; Sus scrofa
+MAPT	Homo sapiens; Mus musculus
+MDM2	Gallus gallus; Homo sapiens; Mus musculus
+MET	Homo sapiens; Mus musculus; Rattus norvegicus
+MITF	Homo sapiens; Mus musculus; Rattus norvegicus
+MMP10	Homo sapiens
+MTDH	Homo sapiens; Mus musculus
+MTMR3	Homo sapiens
+MTOR	Homo sapiens; Mus musculus; Rattus norvegicus
+NDRG1	Homo sapiens; Mus musculus
+NFE2L2	Homo sapiens; Mus musculus
+NOD2	Homo sapiens
+NOS1	Homo sapiens
+NOS2	Gallus gallus; Homo sapiens; Mus musculus
+NOS3	Homo sapiens
+PDK1	Homo sapiens; Mus musculus; Rattus norvegicus
+PDK4	Homo sapiens
+PIK3CA	Homo sapiens
+PIK3CB	Homo sapiens
+PIK3R2	Danio rerio; Homo sapiens; Mus musculus
+PINK1	Homo sapiens; Mus musculus
+PKM	Homo sapiens; Mus musculus
+PLD1	Homo sapiens
+PLD2	Homo sapiens
+PLK2	Homo sapiens
+PRKAA2	Homo sapiens
+PRKD1	Homo sapiens
+PRKDC	Homo sapiens
+PSAP	Homo sapiens
+PTEN	Bos taurus; Homo sapiens; Mus musculus; Rattus norvegicus
+PTGER2	Homo sapiens
+PTPN22	Homo sapiens
+RAB11A	Homo sapiens
+RAB1A	Homo sapiens
+RPTOR	Homo sapiens
+S100A8	Homo sapiens
+S100A9	Homo sapiens
+SHC1	Homo sapiens
+SIRT1	Homo sapiens; Mus musculus; Rattus norvegicus
+SIRT2	Homo sapiens
+SIRT6	Homo sapiens
+SMAD2	Homo sapiens; Mus musculus
+SMAD4	Homo sapiens; Mus musculus; Rattus norvegicus
+SMYD3	Homo sapiens
+SNAI1	Homo sapiens; Mus musculus; Rattus norvegicus
+SOD2	Homo sapiens; Mus musculus; Rattus norvegicus
+SPHK1	Homo sapiens
+SQSTM1	Mus musculus
+STAM2	Homo sapiens
+STIM1	Homo sapiens
+STK11	Homo sapiens
+TAB2	Homo sapiens; Mus musculus
+TAB3	Homo sapiens
+TBC1D14	Homo sapiens
+TBC1D9	Homo sapiens
+TBK1	Homo sapiens
+TFEB	Homo sapiens
+TGFB1	Homo sapiens; Mus musculus
+THBS2	Homo sapiens
+TNF	Homo sapiens; Mus musculus
+TNFRSF10B	Homo sapiens
+TNFSF10	Homo sapiens
+TP53INP1	Homo sapiens
+TP63	Danio rerio; Homo sapiens
+TP73	Homo sapiens
+TRIM13	Homo sapiens
+TRIM8	Homo sapiens
+TSG101	Homo sapiens
+UBASH3B	Homo sapiens
+UBQLN1	Homo sapiens
+ULK1	Homo sapiens; Mus musculus
+ULK2	Homo sapiens
+USP13	Homo sapiens
+VPS51	Homo sapiens
+ZC3H12A	Homo sapiens; Mus musculus

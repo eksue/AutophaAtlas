@@ -1,0 +1,850 @@
+[
+  {
+    "TF": "AR",
+    "Target_gene": "PTEN",
+    "Function": "Activation",
+    "PMID": "23418309",
+    "TF_Entrez": "367",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "AR",
+    "Target_gene": "PTEN",
+    "Function": "Unknown",
+    "PMID": "20729295;21532617",
+    "TF_Entrez": "367",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "ATF1",
+    "Target_gene": "MAP1LC3B",
+    "Function": "Activation",
+    "PMID": "20514020",
+    "TF_Entrez": "466",
+    "Target_gene_Entrez": "81631"
+  },
+  {
+    "TF": "ATF2",
+    "Target_gene": "TNF",
+    "Function": "Activation",
+    "PMID": "10688670;10748079;10913190;20068037",
+    "TF_Entrez": "1386",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "ATF4",
+    "Target_gene": "ATG5",
+    "Function": "Activation",
+    "PMID": "20038797",
+    "TF_Entrez": "468",
+    "Target_gene_Entrez": "9474"
+  },
+  {
+    "TF": "ATF4",
+    "Target_gene": "MAP1LC3B",
+    "Function": "Activation",
+    "PMID": "20038797;20514020",
+    "TF_Entrez": "468",
+    "Target_gene_Entrez": "81631"
+  },
+  {
+    "TF": "BCL6",
+    "Target_gene": "BCL2L1",
+    "Function": "Repression",
+    "PMID": "11777915",
+    "TF_Entrez": "604",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "CEBPB",
+    "Target_gene": "BCL2L1",
+    "Function": "Unknown",
+    "PMID": "19043455",
+    "TF_Entrez": "1051",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "CEBPB",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "10629048;9566900",
+    "TF_Entrez": "1051",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "CEBPD",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "10629048",
+    "TF_Entrez": "1052",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "DDIT3",
+    "Target_gene": "ATG5",
+    "Function": "Activation",
+    "PMID": "20038797",
+    "TF_Entrez": "1649",
+    "Target_gene_Entrez": "9474"
+  },
+  {
+    "TF": "DDIT3",
+    "Target_gene": "MAP1LC3B",
+    "Function": "Activation",
+    "PMID": "20038797",
+    "TF_Entrez": "1649",
+    "Target_gene_Entrez": "81631"
+  },
+  {
+    "TF": "E2F1",
+    "Target_gene": "ATG5",
+    "Function": "Activation",
+    "PMID": "18408756",
+    "TF_Entrez": "1869",
+    "Target_gene_Entrez": "9474"
+  },
+  {
+    "TF": "E2F1",
+    "Target_gene": "MAP1LC3A",
+    "Function": "Activation",
+    "PMID": "18408756",
+    "TF_Entrez": "1869",
+    "Target_gene_Entrez": "84557"
+  },
+  {
+    "TF": "E2F1",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "17707233",
+    "TF_Entrez": "1869",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "E2F1",
+    "Target_gene": "ULK1",
+    "Function": "Activation",
+    "PMID": "18408756",
+    "TF_Entrez": "1869",
+    "Target_gene_Entrez": "8408"
+  },
+  {
+    "TF": "EGR1",
+    "Target_gene": "PTEN",
+    "Function": "Activation",
+    "PMID": "17516844;20514024",
+    "TF_Entrez": "1958",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "EGR1",
+    "Target_gene": "PTEN",
+    "Function": "Unknown",
+    "PMID": "20959484",
+    "TF_Entrez": "1958",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "EGR1",
+    "Target_gene": "TNF",
+    "Function": "Activation",
+    "PMID": "10913190;14767560",
+    "TF_Entrez": "1958",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "ETS1",
+    "Target_gene": "SQSTM1",
+    "Function": "Unknown",
+    "PMID": "9762895",
+    "TF_Entrez": "2113",
+    "Target_gene_Entrez": "8878"
+  },
+  {
+    "TF": "ETV4",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "7896795",
+    "TF_Entrez": "2118",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "EZH2",
+    "Target_gene": "PTEN",
+    "Function": "Unknown",
+    "PMID": "22956625",
+    "TF_Entrez": "2146",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "FOS",
+    "Target_gene": "BCL2L1",
+    "Function": "Unknown",
+    "PMID": "16911523",
+    "TF_Entrez": "2353",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "FOXO3",
+    "Target_gene": "PIK3CA",
+    "Function": "Unknown",
+    "PMID": "19299143",
+    "TF_Entrez": "2309",
+    "Target_gene_Entrez": "5290"
+  },
+  {
+    "TF": "HDAC11",
+    "Target_gene": "TNF",
+    "Function": "Repression",
+    "PMID": "21239696",
+    "TF_Entrez": "79885",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "HDAC3",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "15356147",
+    "TF_Entrez": "8841",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "HES1",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "18414037",
+    "TF_Entrez": "3280",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "HIF1A",
+    "Target_gene": "PIK3CA",
+    "Function": "Unknown",
+    "PMID": "23060442",
+    "TF_Entrez": "3091",
+    "Target_gene_Entrez": "5290"
+  },
+  {
+    "TF": "HMGB2",
+    "Target_gene": "TNF",
+    "Function": "Activation",
+    "PMID": "18218727",
+    "TF_Entrez": "3148",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "HSF1",
+    "Target_gene": "ATG7",
+    "Function": "Activation",
+    "PMID": "23386620",
+    "TF_Entrez": "3297",
+    "Target_gene_Entrez": "10533"
+  },
+  {
+    "TF": "HSF1",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "18689673",
+    "TF_Entrez": "3297",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "IRF5",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "20237317",
+    "TF_Entrez": "3663",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "JUN",
+    "Target_gene": "BCL2L1",
+    "Function": "Unknown",
+    "PMID": "16911523",
+    "TF_Entrez": "3725",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "JUN",
+    "Target_gene": "BECN1",
+    "Function": "Activation",
+    "PMID": "19060920",
+    "TF_Entrez": "3725",
+    "Target_gene_Entrez": "8678"
+  },
+  {
+    "TF": "JUN",
+    "Target_gene": "CTSL",
+    "Function": "Activation",
+    "PMID": "9038212",
+    "TF_Entrez": "3725",
+    "Target_gene_Entrez": "1514"
+  },
+  {
+    "TF": "JUN",
+    "Target_gene": "TNF",
+    "Function": "Activation",
+    "PMID": "10318823;10688670;10748079;10913190",
+    "TF_Entrez": "3725",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "JUN",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "7896795;9566900",
+    "TF_Entrez": "3725",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "LRRFIP1",
+    "Target_gene": "TNF",
+    "Function": "Repression",
+    "PMID": "16199883",
+    "TF_Entrez": "9208",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "MTA1",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "11948399",
+    "TF_Entrez": "9112",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "MTA1",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "22700976",
+    "TF_Entrez": "9112",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "MXD1",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "17998413",
+    "TF_Entrez": "4084",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "NFAT5",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "11485737",
+    "TF_Entrez": "10725",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "AKT2",
+    "Function": "Repression",
+    "PMID": "20514445",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "208"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "12226754;14978135;15756023;15856023;15986355;16904634;18223231;20066113",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "BCL2L1",
+    "Function": "Repression",
+    "PMID": "15231833",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "BCL2L1",
+    "Function": "Unknown",
+    "PMID": "10733571;10925251;12176906;14739605;16453001;17673602;18222423",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "PTEN",
+    "Function": "Activation",
+    "PMID": "17334236;19940030",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "19940030",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "SQSTM1",
+    "Function": "Unknown",
+    "PMID": "9762895",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "8878"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "TNF",
+    "Function": "Activation",
+    "PMID": "10079106;10748079;11749970;12058956;12686724;15013838;16707469;16916598;17407192;18057724;20066113;7876168;8219230;8679226",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "NFKB1",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "10551799;10837498;10963848;11297551;14960579;15812247;16040075;16433741;17442180;17707233;18285351;20237317;9916895",
+    "TF_Entrez": "4790",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "NFYA",
+    "Target_gene": "STK11",
+    "Function": "Unknown",
+    "PMID": "22412893",
+    "TF_Entrez": "4800",
+    "Target_gene_Entrez": "6794"
+  },
+  {
+    "TF": "NFYB",
+    "Target_gene": "STK11",
+    "Function": "Unknown",
+    "PMID": "22412893",
+    "TF_Entrez": "4801",
+    "Target_gene_Entrez": "6794"
+  },
+  {
+    "TF": "NKX2-1",
+    "Target_gene": "STK11",
+    "Function": "Repression",
+    "PMID": "23995788",
+    "TF_Entrez": "7080",
+    "Target_gene_Entrez": "6794"
+  },
+  {
+    "TF": "NR1H4",
+    "Target_gene": "STK11",
+    "Function": "Activation",
+    "PMID": "22265968",
+    "TF_Entrez": "9971",
+    "Target_gene_Entrez": "6794"
+  },
+  {
+    "TF": "NR1I2",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "16085054",
+    "TF_Entrez": "8856",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "NR3C1",
+    "Target_gene": "BAD",
+    "Function": "Activation",
+    "PMID": "17496926",
+    "TF_Entrez": "2908",
+    "Target_gene_Entrez": "572"
+  },
+  {
+    "TF": "NR4A1",
+    "Target_gene": "TNF",
+    "Function": "Repression",
+    "PMID": "19213954",
+    "TF_Entrez": "3164",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "NUPR1",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "18690848",
+    "TF_Entrez": "26471",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "PAX3",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "10871843",
+    "TF_Entrez": "5077",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "POU2F1",
+    "Target_gene": "RPTOR",
+    "Function": "Unknown",
+    "PMID": "21060808",
+    "TF_Entrez": "5451",
+    "Target_gene_Entrez": "57521"
+  },
+  {
+    "TF": "PPARG",
+    "Target_gene": "BAD",
+    "Function": "Activation",
+    "PMID": "14960510",
+    "TF_Entrez": "5468",
+    "Target_gene_Entrez": "572"
+  },
+  {
+    "TF": "PPARG",
+    "Target_gene": "BCL2L1",
+    "Function": "Repression",
+    "PMID": "14960510",
+    "TF_Entrez": "5468",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "PPARG",
+    "Target_gene": "PTEN",
+    "Function": "Activation",
+    "PMID": "11378386;16425225;16775433;20198337",
+    "TF_Entrez": "5468",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "PROX1",
+    "Target_gene": "AKT2",
+    "Function": "Repression",
+    "PMID": "22982861",
+    "TF_Entrez": "5629",
+    "Target_gene_Entrez": "208"
+  },
+  {
+    "TF": "RARA",
+    "Target_gene": "RPTOR",
+    "Function": "Unknown",
+    "PMID": "21060808",
+    "TF_Entrez": "5914",
+    "Target_gene_Entrez": "57521"
+  },
+  {
+    "TF": "RBPJ",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "17245125",
+    "TF_Entrez": "3516",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "AKT2",
+    "Function": "Repression",
+    "PMID": "20514445",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "208"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "BAD",
+    "Function": "Activation",
+    "PMID": "20596645",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "572"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "12226754;14978135;15756023;15856023;15986355;16904634;18223231;20066113;20585448",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "BCL2L1",
+    "Function": "Repression",
+    "PMID": "15231833",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "BCL2L1",
+    "Function": "Unknown",
+    "PMID": "10733571;10925251;14739605;16453001;17673602",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "PTEN",
+    "Function": "Activation",
+    "PMID": "17334236;19940030",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "19940030",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "TNF",
+    "Function": "Activation",
+    "PMID": "10079106;10748079;11749970;12058956;12686724;15013838;16707469;16916598;17407192;18057724;20066113;7876168;8219230;8679226",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "RELA",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "10551799;10837498;10963848;11297551;14960579;15812247;16040075;16433741;17442180;17707233;18285351;20237317;9916895",
+    "TF_Entrez": "5970",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "SALL4",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "19440552",
+    "TF_Entrez": "57167",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "SIRT1",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "21245135",
+    "TF_Entrez": "23411",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "SP1",
+    "Target_gene": "CTSL",
+    "Function": "Activation",
+    "PMID": "11742542",
+    "TF_Entrez": "6667",
+    "Target_gene_Entrez": "1514"
+  },
+  {
+    "TF": "SP1",
+    "Target_gene": "PTEN",
+    "Function": "Unknown",
+    "PMID": "22030357",
+    "TF_Entrez": "6667",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "SP1",
+    "Target_gene": "SQSTM1",
+    "Function": "Unknown",
+    "PMID": "9762895",
+    "TF_Entrez": "6667",
+    "Target_gene_Entrez": "8878"
+  },
+  {
+    "TF": "SP1",
+    "Target_gene": "STK11",
+    "Function": "Unknown",
+    "PMID": "22412893;23995788",
+    "TF_Entrez": "6667",
+    "Target_gene_Entrez": "6794"
+  },
+  {
+    "TF": "SP1",
+    "Target_gene": "TNF",
+    "Function": "Activation",
+    "PMID": "10688670;10913190",
+    "TF_Entrez": "6667",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "SP1",
+    "Target_gene": "TNF",
+    "Function": "Repression",
+    "PMID": "12759366",
+    "TF_Entrez": "6667",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "SP3",
+    "Target_gene": "CTSL",
+    "Function": "Activation",
+    "PMID": "11742542",
+    "TF_Entrez": "6670",
+    "Target_gene_Entrez": "1514"
+  },
+  {
+    "TF": "SPDEF",
+    "Target_gene": "SQSTM1",
+    "Function": "Activation",
+    "PMID": "12700667",
+    "TF_Entrez": "25803",
+    "Target_gene_Entrez": "8878"
+  },
+  {
+    "TF": "SPI1",
+    "Target_gene": "TNF",
+    "Function": "Unknown",
+    "PMID": "10748079",
+    "TF_Entrez": "6688",
+    "Target_gene_Entrez": "7124"
+  },
+  {
+    "TF": "SREBF1",
+    "Target_gene": "BCL2L1",
+    "Function": "Repression",
+    "PMID": "16091421",
+    "TF_Entrez": "6720",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "STAT1",
+    "Target_gene": "CTSL",
+    "Function": "Unknown",
+    "PMID": "11556541",
+    "TF_Entrez": "6772",
+    "Target_gene_Entrez": "1514"
+  },
+  {
+    "TF": "STAT3",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "11369651;15184887;15805299;16651438;17880940;20069389;21435102",
+    "TF_Entrez": "6774",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "STAT3",
+    "Target_gene": "BCL2L1",
+    "Function": "Repression",
+    "PMID": "20067773",
+    "TF_Entrez": "6774",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "STAT3",
+    "Target_gene": "BCL2L1",
+    "Function": "Unknown",
+    "PMID": "15469392;16384639;18222423;18790750;20654581;21172343;21344490",
+    "TF_Entrez": "6774",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "STAT3",
+    "Target_gene": "PTEN",
+    "Function": "Activation",
+    "PMID": "22055460",
+    "TF_Entrez": "6774",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "STAT3",
+    "Target_gene": "STK11",
+    "Function": "Unknown",
+    "PMID": "24913037",
+    "TF_Entrez": "6774",
+    "Target_gene_Entrez": "6794"
+  },
+  {
+    "TF": "STAT5A",
+    "Target_gene": "BCL2L1",
+    "Function": "Unknown",
+    "PMID": "11756417",
+    "TF_Entrez": "6776",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "STAT5A",
+    "Target_gene": "STK11",
+    "Function": "Unknown",
+    "PMID": "24913037",
+    "TF_Entrez": "6776",
+    "Target_gene_Entrez": "6794"
+  },
+  {
+    "TF": "STAT5B",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "20585448",
+    "TF_Entrez": "6777",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "TCF4",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "21132538",
+    "TF_Entrez": "6925",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "TFAP2A",
+    "Target_gene": "PTEN",
+    "Function": "Activation",
+    "PMID": "18316341",
+    "TF_Entrez": "7020",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "TFDP3",
+    "Target_gene": "MAP1LC3B",
+    "Function": "Activation",
+    "PMID": "22482402",
+    "TF_Entrez": "51270",
+    "Target_gene_Entrez": "81631"
+  },
+  {
+    "TF": "TP53",
+    "Target_gene": "BCL2L1",
+    "Function": "Activation",
+    "PMID": "9000137",
+    "TF_Entrez": "7157",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "TP53",
+    "Target_gene": "BCL2L1",
+    "Function": "Repression",
+    "PMID": "18172861",
+    "TF_Entrez": "7157",
+    "Target_gene_Entrez": "598"
+  },
+  {
+    "TF": "TP53",
+    "Target_gene": "PTEN",
+    "Function": "Repression",
+    "PMID": "17344317",
+    "TF_Entrez": "7157",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "TP53",
+    "Target_gene": "PTEN",
+    "Function": "Unknown",
+    "PMID": "11545734",
+    "TF_Entrez": "7157",
+    "Target_gene_Entrez": "5728"
+  },
+  {
+    "TF": "TWIST1",
+    "Target_gene": "AKT2",
+    "Function": "Activation",
+    "PMID": "21876555;22982861",
+    "TF_Entrez": "7291",
+    "Target_gene_Entrez": "208"
+  },
+  {
+    "TF": "XBP1",
+    "Target_gene": "ERN1",
+    "Function": "Unknown",
+    "PMID": "20513357",
+    "TF_Entrez": "7494",
+    "Target_gene_Entrez": "2081"
+  }
+]

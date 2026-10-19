@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yxn.data.dao.DrugBasicInfoDao">
+
+  <!-- resultMap: 映射数据库列到实体字段 -->
+  <resultMap id="DrugBasicInfoResult" type="com.yxn.data.entity.DrugBasicInfo">
+    <result property="drugbankId" column="drugbank_id" />
+    <result property="drugName" column="drug_name" />
+    <result property="drugType" column="drug_type" />
+    <result property="groups" column="groups" />
+    <result property="description" column="description" />
+  </resultMap>
+
+  <!-- 查询所有 -->
+  <select id="findAll" resultMap="DrugBasicInfoResult">
+    SELECT drugbank_id, drug_name, drug_type, groups, description
+    FROM drug_basic_info
+  </select>
+
+  <!-- 按 drugbank_id 查询（假设唯一） -->
+  <select id="findByDrugbankId" parameterType="String" resultType="com.yxn.data.entity.DrugBasicInfo">
+    SELECT drugbank_id, drug_name, drug_type, `groups`, description
+    FROM drug_basic_info
+    WHERE drugbank_id = #{drugbankId}
+  </select>
+
+
+  <!-- 按名称模糊搜索 -->
+  <select id="searchByName" parameterType="string" resultMap="DrugBasicInfoResult">
+    SELECT drugbank_id, drug_name, drug_type, groups, description
+    FROM drug_basic_info
+    WHERE drug_name LIKE CONCAT('%', #{name}, '%')
+  </select>
+
+</mapper>

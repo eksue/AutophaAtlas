@@ -1,0 +1,386 @@
+[
+  {
+    "gene": "ABL1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0218749740,(Bos_taurus:0.0582063146,((((Canis_lupus_familiaris:0.0331563781,Felis_catus:0.0185161024)100:0.0225590670,(Erinaceus_europaeus:0.0658892134,((Gallus_gallus:0.2279686683,(Homo_sapiens:0.0055753115,Macaca_mulatta:0.0076685680)100:0.0366449114)68:0.0048373261,(Mus_musculus:0.0215094740,Rattus_norvegicus:0.0190123925)100:0.1180428756)84:0.0179943366)47:0.0038175116)50:0.0028332251,Rhinolophus_ferrumequinum:0.0447239427)42:0.0021808017,Camelus_dromedarius:0.0253045166)57:0.0049336411)36:0.0017147311,Sus_scrofa:0.0368104038);"
+  },
+  {
+    "gene": "ABL2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0116675024,(Bos_taurus:0.0171402709,((((Canis_lupus_familiaris:0.0103756748,Felis_catus:0.0065741402)63:0.0007144570,(Homo_sapiens:0.0033885646,Macaca_mulatta:0.0041690492)94:0.0128166925)71:0.0017036853,((Erinaceus_europaeus:0.0455388239,Gallus_gallus:0.1544343993)72:0.0101240653,((Mus_musculus:0.0061234895,Rattus_norvegicus:0.0161007625)100:0.0407433946,Rhinolophus_ferrumequinum:0.0248715308)72:0.0040578294)72:0.0047078541)79:0.0022660825,Sus_scrofa:0.0128314937)55:0.0038561375)57:0.0027092058,Camelus_dromedarius:0.0691099154);"
+  },
+  {
+    "gene": "ACBD5",
+    "treefile": "(Balaenoptera_acutorostrata:0.0295961798,Bos_taurus:0.0917011257,((((((Canis_lupus_familiaris:0.0414938917,Felis_catus:0.0406241401)75:0.0096749597,Rhinolophus_ferrumequinum:0.1234220388)44:0.0072016952,((Homo_sapiens:0.0344974124,Macaca_mulatta:0.0065131943)100:0.0545090062,Mus_musculus:0.2010461389)68:0.0080110366)42:0.0070209868,Erinaceus_europaeus:0.2276159430)96:0.0191170241,Camelus_dromedarius:0.0662239870)67:0.0064419174,Sus_scrofa:0.0885102817)74:0.0091420189);"
+  },
+  {
+    "gene": "AKT2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0157708665,(((Bos_taurus:0.0048211476,((Camelus_dromedarius:0.0023313584,Mus_musculus:0.0199661752)63:0.0025004746,Sus_scrofa:0.0150366146)38:0.0000010000)23:0.0000010000,(Erinaceus_europaeus:0.0275272954,Rhinolophus_ferrumequinum:0.0072673627)35:0.0023919396)55:0.0024584591,(Homo_sapiens:0.0048209757,Macaca_mulatta:0.0000010000)85:0.0023842559)100:0.0621412724,(Canis_lupus_familiaris:0.3887115621,Felis_catus:0.0000021370)88:0.0257650539);"
+  },
+  {
+    "gene": "AKT3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0007350731,(((((Bos_taurus:0.0000000000,Sus_scrofa:0.0000000000):0.0000000000,Macaca_mulatta:0.0000000000):0.0000009771,Homo_sapiens:0.0000009771)42:0.0000009771,(Erinaceus_europaeus:0.1840949717,Rhinolophus_ferrumequinum:0.1854800064)27:0.0000009771)54:0.0000009771,Mus_musculus:0.3697224637)100:5.8487607140,((Canis_lupus_familiaris:0.7472072661,Felis_catus:1.1674384850)82:0.5804131105,Camelus_dromedarius:0.3211158266)45:0.1999084587);"
+  },
+  {
+    "gene": "AMFR",
+    "treefile": "(Balaenoptera_acutorostrata:0.0153552354,Bos_taurus:0.0139071679,(((((Canis_lupus_familiaris:0.0234832848,Felis_catus:0.0154402205)89:0.0098729405,(Erinaceus_europaeus:0.0364784166,((Homo_sapiens:0.0065733291,Macaca_mulatta:0.0031462139)99:0.0202979698,Mus_musculus:0.0427372010)84:0.0100380364)50:0.0038997182)87:0.0114207591,Rhinolophus_ferrumequinum:0.0269736384)49:0.0069397813,Camelus_dromedarius:0.0076333716)31:0.0000010000,Sus_scrofa:0.0110912233)74:0.0037099771);"
+  },
+  {
+    "gene": "ANXA7",
+    "treefile": "(Balaenoptera_acutorostrata:0.0425327981,((Bos_taurus:0.0227530880,Camelus_dromedarius:0.0352488755)44:0.0042695197,Sus_scrofa:0.0230381041)38:0.0031859197,(((Canis_lupus_familiaris:0.0191126236,Felis_catus:0.0386658132)49:0.0036876246,Erinaceus_europaeus:0.0890072685)68:0.0066465321,(((Homo_sapiens:0.0148023778,Macaca_mulatta:0.0000013343)100:0.0243606650,Mus_musculus:0.0597412510)83:0.0081371524,Rhinolophus_ferrumequinum:0.0326404663)71:0.0061017322)59:0.0046816251);"
+  },
+  {
+    "gene": "APOL6",
+    "treefile": "(Balaenoptera_acutorostrata:0.1915929747,Bos_taurus:0.2949796923,((((Canis_lupus_familiaris:0.5455533696,Felis_catus:0.2184154206)90:0.1388333319,(((Homo_sapiens:0.1118173741,Macaca_mulatta:0.2588593142)100:0.4739944957,Mus_musculus:1.0952449422)83:0.1832384872,Rhinolophus_ferrumequinum:0.7595186777)85:0.1729299575)91:0.1197190130,Camelus_dromedarius:0.3681736364)51:0.0652632102,Sus_scrofa:0.5172229052)85:0.0541961898);"
+  },
+  {
+    "gene": "APP",
+    "treefile": "(Balaenoptera_acutorostrata:0.0091384373,(((Bos_taurus:0.0118325228,Camelus_dromedarius:0.0073700309)15:0.0000010000,Rhinolophus_ferrumequinum:0.0091703036)40:0.0012843250,(Canis_lupus_familiaris:0.0087451902,(Erinaceus_europaeus:0.0180801364,Felis_catus:0.0072804850)59:0.0023519483)83:0.0033133242)32:0.0000010000,(((Homo_sapiens:0.0016171715,Macaca_mulatta:0.0035819276)100:0.0138090934,Mus_musculus:0.0221400153)74:0.0047939145,Sus_scrofa:0.0027777781)41:0.0010901068);"
+  },
+  {
+    "gene": "ATG10",
+    "treefile": "(Balaenoptera_acutorostrata:0.0567290461,Bos_taurus:0.1338434866,(((Canis_lupus_familiaris:0.0505473900,Felis_catus:0.1266804402)88:0.0805574081,((Erinaceus_europaeus:0.1676727913,Rhinolophus_ferrumequinum:0.0719088797)60:0.0147015962,((Homo_sapiens:0.0171633709,Macaca_mulatta:0.0534789777)100:0.1435949309,Mus_musculus:0.2334673645)49:0.0105736574)58:0.0100510458)83:0.0290417947,(Camelus_dromedarius:0.0723024930,Sus_scrofa:0.1536470049)48:0.0000024189)85:0.0259908966);"
+  },
+  {
+    "gene": "ATG2A",
+    "treefile": "(Balaenoptera_acutorostrata:0.0238664090,Bos_taurus:0.0483001448,(((((Canis_lupus_familiaris:0.0300291102,Felis_catus:0.0228271546)100:0.0230749239,Rhinolophus_ferrumequinum:0.0352179154)49:0.0028848989,(Erinaceus_europaeus:0.1333100370,((Homo_sapiens:0.0065856578,Macaca_mulatta:0.0768984746)100:0.0341231147,Mus_musculus:0.1436270621)88:0.0143573014)66:0.0065251293)100:0.0411992475,Sus_scrofa:0.0512751996)52:0.0055680269,Camelus_dromedarius:0.0350995509)89:0.0072813222);"
+  },
+  {
+    "gene": "ATG2B",
+    "treefile": "(Balaenoptera_acutorostrata:0.0259386310,Bos_taurus:0.0253294096,((((((Canis_lupus_familiaris:0.0242365203,Felis_catus:0.0261926704)99:0.0089492101,Erinaceus_europaeus:0.0807092794)76:0.0023316172,Rhinolophus_ferrumequinum:0.0400018722)73:0.0023183628,((Homo_sapiens:0.0088169368,Macaca_mulatta:0.0047615674)100:0.0153586259,Mus_musculus:0.0831549348)99:0.0132801644)100:0.0073426492,Camelus_dromedarius:0.0192766040)69:0.0017245619,Sus_scrofa:0.0276769989)97:0.0064239091);"
+  },
+  {
+    "gene": "ATG4B",
+    "treefile": "(Balaenoptera_acutorostrata:0.0735872306,Bos_taurus:0.1202470878,((((((Canis_lupus_familiaris:0.0215841716,Felis_catus:0.1009222167)85:0.0319567225,((Homo_sapiens:0.1353856039,Macaca_mulatta:0.0214835162)98:0.1129427841,Mus_musculus:0.0530652150)64:0.0594134555)56:0.0534532048,Rhinolophus_ferrumequinum:0.1010997352)79:0.0807701268,Erinaceus_europaeus:0.3180102068)72:0.0296234544,Camelus_dromedarius:0.0479892155)79:0.0211857621,Sus_scrofa:0.0777662363)94:0.0395628548);"
+  },
+  {
+    "gene": "ATG4C",
+    "treefile": "(Balaenoptera_acutorostrata:0.0207793383,Bos_taurus:0.0160871911,(((Canis_lupus_familiaris:0.0136786112,Felis_catus:0.0020733986)97:0.0107934047,((Erinaceus_europaeus:0.0624967859,((Homo_sapiens:0.0037384485,Macaca_mulatta:0.1743016924)89:0.0097074052,Mus_musculus:0.1033019755)81:0.0157388859)28:0.0000020040,Rhinolophus_ferrumequinum:0.0205240417)72:0.0052019425)77:0.0067066005,(Camelus_dromedarius:0.0142245678,Sus_scrofa:0.0310898330)64:0.0024234258)73:0.0037711859);"
+  },
+  {
+    "gene": "ATG5",
+    "treefile": "(Balaenoptera_acutorostrata:0.0000010000,((Bos_taurus:0.4959293834,Sus_scrofa:0.1376993420)97:0.3715627703,Camelus_dromedarius:0.0056492625)51:0.0000021592,((((Canis_lupus_familiaris:0.0000010000,Erinaceus_europaeus:0.0456058337)33:0.0000010000,((Homo_sapiens:0.0000010000,Macaca_mulatta:0.0000010000)74:0.0056105589,Mus_musculus:0.0461564327)43:0.0055335764)58:0.0061620730,Felis_catus:0.0056684388)70:0.0060965727,Rhinolophus_ferrumequinum:0.0230340020)73:0.0063897580);"
+  },
+  {
+    "gene": "ATG7",
+    "treefile": "(Balaenoptera_acutorostrata:0.0588452253,((Bos_taurus:0.1209911612,Sus_scrofa:0.0369702545)14:0.0013263586,((((Canis_lupus_familiaris:0.0352858861,Felis_catus:0.0225541040)99:0.0250122749,Rhinolophus_ferrumequinum:0.0448948822)50:0.0015776520,((Homo_sapiens:0.0420590031,Macaca_mulatta:0.0053396046)98:0.0301124762,Mus_musculus:0.1092714375)38:0.0126154641)34:0.0021143628,Erinaceus_europaeus:0.2242188319)35:0.0058133386)46:0.0040657600,Camelus_dromedarius:0.0343139875);"
+  },
+  {
+    "gene": "ATG9A",
+    "treefile": "(Balaenoptera_acutorostrata:0.0012117494,Bos_taurus:0.0012102191,((((Canis_lupus_familiaris:0.0044831276,Felis_catus:0.0015614611)86:0.0036444236,((Homo_sapiens:0.0011015146,Macaca_mulatta:0.0036330275)97:0.0070755228,Rhinolophus_ferrumequinum:0.0064210230)60:0.0032831727)28:0.0021371338,(Erinaceus_europaeus:0.0201570946,Mus_musculus:0.0159239910)28:0.0010039420)59:0.0016901392,(Camelus_dromedarius:0.0011649183,Sus_scrofa:0.0063132526)66:0.0014540926)76:0.0009714113);"
+  },
+  {
+    "gene": "ATG9B",
+    "treefile": "(Balaenoptera_acutorostrata:0.0919181526,Bos_taurus:0.0657194577,((((Canis_lupus_familiaris:0.0280235120,Felis_catus:0.0145312775)100:0.0206021671,((Erinaceus_europaeus:0.1562676268,((Homo_sapiens:0.0169106633,Macaca_mulatta:0.0147513695)100:0.0496654378,Mus_musculus:0.1069883728)100:0.0289052766)42:0.0064717865,Rhinolophus_ferrumequinum:0.1423929104)36:0.0011738358)100:0.0217924298,Sus_scrofa:0.0589154084)63:0.0049592449,Camelus_dromedarius:0.0402515326)77:0.0096748687);"
+  },
+  {
+    "gene": "AURKA",
+    "treefile": "(Balaenoptera_acutorostrata:0.0323797131,Bos_taurus:0.0480619227,(((((Canis_lupus_familiaris:0.0530177116,Felis_catus:0.0242903853)88:0.0197044041,(Erinaceus_europaeus:0.0702602738,(Homo_sapiens:0.0072337609,Macaca_mulatta:0.0226400586)100:0.0826585900)38:0.0093766405)53:0.0128034836,Rhinolophus_ferrumequinum:0.0565595427)56:0.0083838252,Mus_musculus:0.2214307228)97:0.0309312081,(Camelus_dromedarius:0.0332594122,Sus_scrofa:0.0615381031)39:0.0023379634)79:0.0122390548);"
+  },
+  {
+    "gene": "BAD",
+    "treefile": "(Balaenoptera_acutorostrata:0.0592452702,Bos_taurus:0.1226309010,((((Canis_lupus_familiaris:0.0871121925,(((Erinaceus_europaeus:0.2011855931,Rhinolophus_ferrumequinum:0.0951251151)53:0.0099636832,(Homo_sapiens:0.0283386798,Macaca_mulatta:0.0065398864)100:0.1241765382)52:0.0149951053,Mus_musculus:0.2530298427)56:0.0148015471)80:0.0167219954,Felis_catus:0.0302004918)81:0.0304852905,Camelus_dromedarius:0.0956862182)71:0.0302791457,Sus_scrofa:0.1058279182)52:0.0153204480);"
+  },
+  {
+    "gene": "BAIAP2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0200866941,(Bos_taurus:0.0116742875,Camelus_dromedarius:0.0249890290)38:0.0016539687,((((Canis_lupus_familiaris:0.0107393502,Felis_catus:0.0139417324)82:0.0155447282,(Erinaceus_europaeus:0.0410933642,Rhinolophus_ferrumequinum:0.0553863082)61:0.0076736941)24:0.0037299199,((Homo_sapiens:0.0002572953,Macaca_mulatta:0.0206761237)100:0.0821097699,Mus_musculus:0.0139444136)81:0.0174519905)52:0.0094505925,Sus_scrofa:0.1006826704)65:0.0071479751);"
+  },
+  {
+    "gene": "BBC3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0067325085,(Bos_taurus:0.0123414571,Homo_sapiens:2.9835096087)85:0.2615592251,(((Canis_lupus_familiaris:0.0000010000,((Erinaceus_europaeus:0.0476784607,Rhinolophus_ferrumequinum:0.0289257550)67:0.0057100490,((Macaca_mulatta:0.0259752108,Mus_musculus:0.1185597996)85:0.0216822302,Sus_scrofa:0.0217955363)48:0.0000023233)20:0.0000024778)21:0.0000010000,Felis_catus:0.0056777225)36:0.0000010000,Camelus_dromedarius:0.0386606506)77:0.0125154772);"
+  },
+  {
+    "gene": "BCL2L11",
+    "treefile": "(Balaenoptera_acutorostrata:0.0702980684,((((Bos_taurus:0.4781626486,Canis_lupus_familiaris:0.2310256696)51:0.1006037732,Erinaceus_europaeus:0.1359188552)38:0.0301822495,Sus_scrofa:0.0437402373)19:0.0098274352,Camelus_dromedarius:0.0319100590)10:0.0000025364,(Felis_catus:0.0616328584,(((Homo_sapiens:0.1657311129,Macaca_mulatta:0.0235787495)93:0.0423791150,Mus_musculus:0.2297303356)82:0.0375714466,Rhinolophus_ferrumequinum:0.8291540785)61:0.0176458345)26:0.0105271626);"
+  },
+  {
+    "gene": "BCL2L1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0085949113,(Bos_taurus:0.0172974633,((((Erinaceus_europaeus:0.0216129329,Mus_musculus:0.1368995266)56:0.0000010000,Rhinolophus_ferrumequinum:0.0129772618)52:0.0043044061,Sus_scrofa:0.0173597782)48:0.0000010000,Camelus_dromedarius:0.0043005477)59:0.0000010000)54:0.0042958642,((Canis_lupus_familiaris:0.0000010000,Homo_sapiens:0.0000010000)42:0.0000010000,(Felis_catus:0.0086119319,Macaca_mulatta:0.0042938600)36:0.0000010000)43:0.0000010000);"
+  },
+  {
+    "gene": "BECN1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0021409438,(((Bos_taurus:0.0066444670,Felis_catus:0.0020712974)27:0.0000010000,((Erinaceus_europaeus:0.0169853719,Camelus_dromedarius:0.0053499325)61:0.0009882008,Rhinolophus_ferrumequinum:0.0231507197)22:0.0000010000)27:0.0000010000,(Canis_lupus_familiaris:0.0064881766,Sus_scrofa:0.0070402392)86:0.0063384087)50:0.0020197982,((Homo_sapiens:0.0022996841,Macaca_mulatta:0.0000010000)85:0.0057669850,Mus_musculus:0.0099186887)80:0.0091588276);"
+  },
+  {
+    "gene": "BIRC2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0399615360,(((Bos_taurus:0.3432927031,Rhinolophus_ferrumequinum:0.0543122095)85:0.0145084966,(Canis_lupus_familiaris:0.0437408490,Felis_catus:0.0602338823)98:0.0300945483)67:0.0076964280,(Erinaceus_europaeus:0.1347971984,((Homo_sapiens:0.0169614104,Macaca_mulatta:0.0001784926)100:0.0339132435,Mus_musculus:0.1805872525)52:0.0078303745)57:0.0081324396)31:0.0031087522,Camelus_dromedarius:0.0669037474);"
+  },
+  {
+    "gene": "BIRC5",
+    "treefile": "(Balaenoptera_acutorostrata:0.0093069425,((Bos_taurus:0.0182709229,Rhinolophus_ferrumequinum:0.0477964999)49:0.0139541868,(Camelus_dromedarius:0.1934729436,Sus_scrofa:0.1823952260)100:1.1249763370)21:0.0000023927,((Canis_lupus_familiaris:0.0214608497,Felis_catus:0.0229919205)56:0.0093060393,(Erinaceus_europaeus:0.3731259957,((Homo_sapiens:0.0256628786,Macaca_mulatta:0.0000023064)87:0.0549514826,Mus_musculus:0.1767376039)31:0.0032659196)35:0.0107382462)44:0.0091633971);"
+  },
+  {
+    "gene": "BIRC6",
+    "treefile": "(Balaenoptera_acutorostrata:0.0063815501,Bos_taurus:0.0090256295,(((((Canis_lupus_familiaris:0.0064512046,Felis_catus:0.0061818061)95:0.0019519142,Erinaceus_europaeus:0.0274649057)63:0.0011392300,Rhinolophus_ferrumequinum:0.0116960107)55:0.0008179751,((Homo_sapiens:0.0026554256,Macaca_mulatta:0.0015882276)100:0.0062516652,Mus_musculus:0.0403264003)100:0.0046432763)94:0.0012091450,(Camelus_dromedarius:0.0051178078,Sus_scrofa:0.0064304090)76:0.0003533307)86:0.0007806854);"
+  },
+  {
+    "gene": "BOK",
+    "treefile": "(Balaenoptera_acutorostrata:0.5340394613,((Bos_taurus:0.0141799092,Sus_scrofa:0.3538733403)82:0.0093650135,(((Canis_lupus_familiaris:0.0381363427,Felis_catus:0.0116245370)34:0.0077370165,Rhinolophus_ferrumequinum:0.1935006352)32:0.0118144172,(Erinaceus_europaeus:0.0777146355,((Homo_sapiens:0.0000010000,Macaca_mulatta:0.0000010000)92:0.0172869055,Mus_musculus:0.0269874666)90:0.0271405767)45:0.0060782357)49:0.0166100356)30:0.0002320384,Camelus_dromedarius:0.0138549586);"
+  },
+  {
+    "gene": "BST2",
+    "treefile": "(Balaenoptera_acutorostrata:0.2149340694,Bos_taurus:0.5316338572,(((((Canis_lupus_familiaris:0.3132175900,Felis_catus:0.3667356067)94:0.2536172501,Rhinolophus_ferrumequinum:0.5329903205)56:0.0497919448,Mus_musculus:1.0618030976)54:0.0874075647,(Homo_sapiens:0.0570054609,Macaca_mulatta:0.1840840455)100:0.7270135241)57:0.0826477343,(Camelus_dromedarius:0.4375960131,Sus_scrofa:0.4308835397)47:0.0589442606)89:0.1720097624);"
+  },
+  {
+    "gene": "C9orf72",
+    "treefile": "(Balaenoptera_acutorostrata:0.0040799107,(((((Bos_taurus:0.0020596655,Camelus_dromedarius:0.0042057019)49:0.0020625525,Sus_scrofa:0.0061960755)53:0.0039964596,(Mus_musculus:0.0104213654,Rhinolophus_ferrumequinum:0.0213381909)66:0.0019023327)14:0.0000010000,Erinaceus_europaeus:0.0020253342)20:0.0000010000,(Homo_sapiens:0.0020346823,Macaca_mulatta:0.0020358424)84:0.0040636210)27:0.0020428460,(Canis_lupus_familiaris:0.0020394734,Felis_catus:0.0000010000)88:0.0020609777);"
+  },
+  {
+    "gene": "CALCOCO2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0463893979,(Bos_taurus:0.0744750971,((((Canis_lupus_familiaris:0.0652642280,Felis_catus:0.1316866267)99:0.0402630383,(Homo_sapiens:0.0327177155,Macaca_mulatta:0.0223525199)100:0.0728461495)74:0.0138685469,Rhinolophus_ferrumequinum:0.1501035939)58:0.0194071363,((Erinaceus_europaeus:0.4745554363,Mus_musculus:1.7775000958)83:0.2552111344,Camelus_dromedarius:0.0822202631)40:0.0142695966)72:0.0086337627)66:0.0032382275,Sus_scrofa:0.0977312431);"
+  },
+  {
+    "gene": "CAMP",
+    "treefile": "(Bos_taurus:0.6519723108,((Canis_lupus_familiaris:0.1519314112,Felis_catus:0.1273536687)100:0.1481902418,(Erinaceus_europaeus:0.3736197199,((Homo_sapiens:0.0573156844,Macaca_mulatta:0.1010255981)100:0.2262250686,Mus_musculus:0.5702349295)63:0.1051636081)45:0.0267147083)34:0.0207789861,Rhinolophus_ferrumequinum:0.2348980438);"
+  },
+  {
+    "gene": "CAPN1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0135600687,Bos_taurus:0.0141208537,(((((Canis_lupus_familiaris:0.0041381565,Felis_catus:0.0114879975)89:0.0084882332,(Homo_sapiens:0.0108171196,Macaca_mulatta:0.0053154796)97:0.0122040109)68:0.0056917618,((Erinaceus_europaeus:0.0365547860,Mus_musculus:0.1248368167)36:0.0038351813,Rhinolophus_ferrumequinum:0.0337589624)27:0.0053927662)81:0.0128171670,Sus_scrofa:0.0244484019)41:0.0047627191,Camelus_dromedarius:0.0110970275)71:0.0059873205);"
+  },
+  {
+    "gene": "CAPNS1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0215929275,((((Bos_taurus:0.0088844916,Camelus_dromedarius:0.0130481679)75:0.0040061038,((Canis_lupus_familiaris:0.0082622272,Felis_catus:0.0041662409)71:0.0080692549,Erinaceus_europaeus:0.0872104200)40:0.0045328098)15:0.0000010000,Sus_scrofa:0.0041842853)11:0.0000010000,((Homo_sapiens:0.0357965943,Macaca_mulatta:0.0000010000)88:0.0082233202,Mus_musculus:0.0476379023)55:0.0091759247)77:0.0052171654,Rhinolophus_ferrumequinum:0.0051490200);"
+  },
+  {
+    "gene": "CATSPER4",
+    "treefile": "(Balaenoptera_acutorostrata:0.0576836994,Bos_taurus:0.1159918849,((((Canis_lupus_familiaris:0.0810084038,Felis_catus:0.0498083876)99:0.0448597941,((Erinaceus_europaeus:0.3556411647,((Homo_sapiens:0.0304546400,Macaca_mulatta:0.0457966780)100:0.1903819424,Mus_musculus:0.4602797914)69:0.0573586070)42:0.0185302606,Rhinolophus_ferrumequinum:0.1639925584)51:0.0091160615)88:0.0322418836,Camelus_dromedarius:0.1333042647)55:0.0080353682,Sus_scrofa:0.1113153658)60:0.0134454097);"
+  },
+  {
+    "gene": "CAT",
+    "treefile": "(Balaenoptera_acutorostrata:0.0441902053,((Bos_taurus:0.0426425290,(((Canis_lupus_familiaris:0.0169206645,Felis_catus:0.0294064655)96:0.0221679456,Sus_scrofa:0.1256657521)31:0.0069507573,((Erinaceus_europaeus:0.0762078781,Camelus_dromedarius:0.0385531993)39:0.0054679418,Mus_musculus:0.0648209446)46:0.0097441719)38:0.0121088519)43:0.0096497586,Rhinolophus_ferrumequinum:0.0909554758)27:0.0032384820,(Homo_sapiens:0.0134934721,Macaca_mulatta:0.0135495810)100:0.0526847270);"
+  },
+  {
+    "gene": "CCND1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0136462538,Bos_taurus:0.0135846684,(((((Canis_lupus_familiaris:0.0035043193,Felis_catus:0.0177681403)90:0.0099859807,(Erinaceus_europaeus:0.3433069517,((Homo_sapiens:0.0034460505,Macaca_mulatta:0.0000010002)60:0.0000010002,Mus_musculus:0.0643770894)73:0.0263436971)97:0.0426553855)37:0.0000020324,Rhinolophus_ferrumequinum:0.0069384882)64:0.0035738215,Camelus_dromedarius:0.0067751321)56:0.0034292393,Sus_scrofa:0.0102706432)82:0.0067266478);"
+  },
+  {
+    "gene": "CDKN2A",
+    "treefile": "(Balaenoptera_acutorostrata:0.1065633914,Bos_taurus:0.1964681121,(((Canis_lupus_familiaris:0.2481416669,Felis_catus:0.1521415430)89:0.0902323078,Homo_sapiens:0.4070872144)57:0.0551487444,(Mus_musculus:1.3506471927,Sus_scrofa:1.1664647594)100:3.9537216240)59:0.0649069388);"
+  },
+  {
+    "gene": "CDKN2D",
+    "treefile": "(Balaenoptera_acutorostrata:0.0168052000,((Bos_taurus:0.0280337573,Sus_scrofa:0.0105378108)75:0.0077577136,Rhinolophus_ferrumequinum:0.0298734553)66:0.0078805105,(((Canis_lupus_familiaris:0.0202468343,Felis_catus:0.0287803788)85:0.0213621205,((Homo_sapiens:0.0055152200,Macaca_mulatta:0.0059400213)98:0.0376664757,Mus_musculus:0.1043070579)87:0.0307472926)21:0.0000010000,(Erinaceus_europaeus:0.1862915431,Camelus_dromedarius:0.0159069261)46:0.0076828311)65:0.0040225743);"
+  },
+  {
+    "gene": "CHEK1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0000010000,Bos_taurus:0.0185906465,(((((Canis_lupus_familiaris:0.0022495086,Rhinolophus_ferrumequinum:0.0138030419)76:0.0023080034,(Erinaceus_europaeus:0.0255505858,((Homo_sapiens:0.1007996963,Macaca_mulatta:0.0000022802)99:0.0151050569,Mus_musculus:0.0552182535)46:0.0044602491)50:0.0000020962)27:0.0000010000,Felis_catus:0.0022756420)56:0.0022830807,Sus_scrofa:0.0022916801)60:0.0023074309,Camelus_dromedarius:0.0045949810)82:0.0022804622);"
+  },
+  {
+    "gene": "CHMP2A",
+    "treefile": "(Balaenoptera_acutorostrata:0.0053226219,((Bos_taurus:0.0000010000,(Erinaceus_europaeus:0.0000023282,Macaca_mulatta:0.3683815613)69:0.0313251449)31:0.0110790732,Camelus_dromedarius:0.0053380397)8:0.0000020984,((Canis_lupus_familiaris:0.0000010000,(Felis_catus:0.0000010000,((Homo_sapiens:0.0058303362,Mus_musculus:0.0053495724)57:0.0114455104,Rhinolophus_ferrumequinum:0.0000010000)11:0.0000021538)8:0.0000010000)22:0.0055785914,Sus_scrofa:0.0000010000)20:0.0054705168);"
+  },
+  {
+    "gene": "CHMP2B",
+    "treefile": "(Balaenoptera_acutorostrata:0.0045246279,((((Bos_taurus:0.0045254447,(Erinaceus_europaeus:0.0045239185,Homo_sapiens:0.0521203898)61:0.0000010000)67:0.0000010000,Felis_catus:0.0000010000)29:0.0000010000,((Canis_lupus_familiaris:0.0000000000,Camelus_dromedarius:0.0000000000):0.0000000000,Mus_musculus:0.0000000000):0.0000010000)22:0.0000010000,(Rhinolophus_ferrumequinum:0.0186075056,Sus_scrofa:0.0045225295)52:0.0000010000)45:0.0000010000,Macaca_mulatta:0.0090847316);"
+  },
+  {
+    "gene": "CHMP3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0175363836,(Bos_taurus:0.0043602717,Homo_sapiens:0.0087174977)40:0.0043374302,((Canis_lupus_familiaris:0.0000010000,(((Erinaceus_europaeus:0.0353750081,Felis_catus:0.0000028699)100:2.3498836000,Mus_musculus:0.0000023374)67:0.0222702405,Macaca_mulatta:0.0043375013)60:0.0087268737)36:0.0043386428,Sus_scrofa:0.0000010000)13:0.0000020171);"
+  },
+  {
+    "gene": "CHMP4A",
+    "treefile": "(Balaenoptera_acutorostrata:0.0394686302,(Bos_taurus:0.0445537861,Homo_sapiens:1.0166707592)60:0.0021906253,(((((Canis_lupus_familiaris:0.1184393516,Macaca_mulatta:0.0297769679)52:0.0209038871,Sus_scrofa:0.0517131103)24:0.0032628544,Rhinolophus_ferrumequinum:0.4226604472)14:0.0099866181,Felis_catus:0.5526686858)50:0.0078136051,Camelus_dromedarius:0.0130422728)53:0.0067168812);"
+  },
+  {
+    "gene": "CHMP4C",
+    "treefile": "(Balaenoptera_acutorostrata:0.0395491795,Bos_taurus:0.0798687314,((((Canis_lupus_familiaris:0.1077098057,(Erinaceus_europaeus:0.0691995900,Felis_catus:0.0061846170)77:0.0182431756)54:0.0137212107,((Homo_sapiens:0.0145974357,Macaca_mulatta:0.0000010000)86:0.0130371180,Rhinolophus_ferrumequinum:0.0680818871)47:0.0075888572)11:0.0138148875,Mus_musculus:0.1412483182)24:0.0138554587,(Camelus_dromedarius:0.0341227426,Sus_scrofa:0.0531753173)47:0.0000021581)14:0.0090443503);"
+  },
+  {
+    "gene": "CHMP6",
+    "treefile": "(Balaenoptera_acutorostrata:0.0103941458,(Bos_taurus:0.0211174172,(((Canis_lupus_familiaris:0.0459387088,Felis_catus:0.0815562345)88:0.0388444714,Rhinolophus_ferrumequinum:0.0080953819)58:0.0131400306,Camelus_dromedarius:0.0275210532)34:0.0055522131)17:0.0000010000,((Erinaceus_europaeus:0.0659284987,Sus_scrofa:0.0368034320)49:0.0058900375,((Homo_sapiens:0.1256346439,Macaca_mulatta:0.0000010000)91:0.0157273496,Mus_musculus:0.0645659945)94:0.0423323812)45:0.0067525940);"
+  },
+  {
+    "gene": "CHRND",
+    "treefile": "(Balaenoptera_acutorostrata:0.1420532177,(((Bos_taurus:0.0498890234,(Mus_musculus:0.1641805062,Rhinolophus_ferrumequinum:0.0849815507)40:0.0307241503)13:0.0094819429,((Canis_lupus_familiaris:0.0319458450,(Erinaceus_europaeus:0.3142606078,Felis_catus:0.0276647638)26:0.0162685385)19:0.0110384443,(Homo_sapiens:0.0063988477,Macaca_mulatta:0.0157279447)100:0.0869071841)22:0.0146739458)57:0.0165014577,Camelus_dromedarius:0.0288477487)65:0.0191356380,Sus_scrofa:0.0539090643);"
+  },
+  {
+    "gene": "CHUK",
+    "treefile": "(Balaenoptera_acutorostrata:0.0121748280,(Bos_taurus:0.0063606477,Sus_scrofa:0.0235288158)78:0.0041079350,(((((Canis_lupus_familiaris:0.0065621435,Felis_catus:0.0402328628)73:0.0062678191,Rhinolophus_ferrumequinum:0.0234086493)29:0.0000009988,(Erinaceus_europaeus:0.0356606282,Mus_musculus:0.2311959978)48:0.0069491694)62:0.0023956220,(Homo_sapiens:0.0415661409,Macaca_mulatta:0.0232563762)100:0.0469381667)52:0.0018561685,Camelus_dromedarius:0.0146278202)88:0.0046147379);"
+  },
+  {
+    "gene": "CISD1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0105001924,((Bos_taurus:0.0000026241,(Felis_catus:0.0718032623,(Homo_sapiens:0.0000020009,Macaca_mulatta:0.0073882808)92:0.1527763078)81:0.0785784041)91:0.0875561640,Sus_scrofa:0.0108282470)51:0.0123062064,(((Canis_lupus_familiaris:0.0739471650,Rhinolophus_ferrumequinum:0.0490321708)33:0.0077886839,(Erinaceus_europaeus:0.0000024537,Mus_musculus:0.2178107194)86:0.0508220756)28:0.0135891658,Camelus_dromedarius:0.0000026757)47:0.0240832325);"
+  },
+  {
+    "gene": "CLTC",
+    "treefile": "(Balaenoptera_acutorostrata:0.0000000000,((((Bos_taurus:0.0005933069,((Canis_lupus_familiaris:0.0000010000,Felis_catus:0.0000010000)71:0.0005933069,Homo_sapiens:0.0011887978)61:0.0000010000)31:0.0000010000,Camelus_dromedarius:0.0000010000)16:0.0000010000,(Erinaceus_europaeus:0.0005933069,(Mus_musculus:0.0011869883,Rhinolophus_ferrumequinum:0.0005933069)65:0.0000010000)24:0.0000010000):0.0000010000,Sus_scrofa:0.0000000000):0.0000000000,Macaca_mulatta:0.0000000000);"
+  },
+  {
+    "gene": "COPZ1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0000000000,(((((((Bos_taurus:0.2591526672,(Mus_musculus:0.0197879102,Sus_scrofa:0.0000020482)100:0.1687474765)25:0.0000024794,Homo_sapiens:0.0373704991)30:0.0000010000,Canis_lupus_familiaris:0.0000010000)42:0.0000010000,Erinaceus_europaeus:0.0000010000):0.0000010000,Rhinolophus_ferrumequinum:0.0000000000):0.0000000000,Felis_catus:0.0000000000):0.0000000000,Camelus_dromedarius:0.0000000000):0.0000000000,Macaca_mulatta:0.0000000000);"
+  },
+  {
+    "gene": "COX5A",
+    "treefile": "(Bos_taurus:0.0145672167,((Canis_lupus_familiaris:0.0258818146,(Homo_sapiens:0.0267330367,Macaca_mulatta:0.0129634880)100:0.0816688894)36:0.0004772441,Mus_musculus:0.0714651931)80:0.0289895432,Sus_scrofa:0.0124326259);"
+  },
+  {
+    "gene": "CTNNB1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0000000000,(((((Bos_taurus:0.0000010000,Rhinolophus_ferrumequinum:0.0000010000)21:0.0000010000,(Erinaceus_europaeus:0.0012617705,((Homo_sapiens:0.0000010000,Macaca_mulatta:0.0000010000)54:0.0000010000,Mus_musculus:0.0012602432)65:0.0012605968)34:0.0000010000):0.0000010000,Sus_scrofa:0.0000000000):0.0000000000,Felis_catus:0.0000000000):0.0000000000,Camelus_dromedarius:0.0000000000):0.0000000000,Canis_lupus_familiaris:0.0000000000);"
+  },
+  {
+    "gene": "CTSL",
+    "treefile": "(Balaenoptera_acutorostrata:0.0865207316,(((((Bos_taurus:0.0735080563,Sus_scrofa:0.0522494926)73:0.0267337958,Canis_lupus_familiaris:0.0299614744)69:0.0278144883,Mus_musculus:0.2722498682)54:0.0280145266,(Homo_sapiens:0.0199415831,Macaca_mulatta:0.0213873556)100:0.1536810758)54:0.0211003367,(Felis_catus:0.4333192935,Rhinolophus_ferrumequinum:0.1265446210)72:0.0256014786)90:0.0444469252,Camelus_dromedarius:0.2123316431);"
+  },
+  {
+    "gene": "CXCL12",
+    "treefile": "(Balaenoptera_acutorostrata:0.0104450292,Bos_taurus:0.0934809768,(((((Canis_lupus_familiaris:0.0886537175,((Erinaceus_europaeus:0.5649486654,Sus_scrofa:0.3881385269)79:0.2812320120,(Homo_sapiens:0.0000020208,Macaca_mulatta:0.0443995139)87:0.2370411138)96:0.5084970732)21:0.0000020199,Camelus_dromedarius:0.0434636315)34:0.0214594822,Felis_catus:0.0211663941)24:0.0000010000,Rhinolophus_ferrumequinum:0.1008276006)16:0.0000010000,Mus_musculus:0.0211828811)55:0.0112784901);"
+  },
+  {
+    "gene": "CXCR3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0144044652,Bos_taurus:0.0623444269,((((Canis_lupus_familiaris:0.0605696223,Felis_catus:0.0424455616)78:0.0250812632,((Erinaceus_europaeus:0.1833051957,Mus_musculus:0.1189866780)36:0.0278448913,(Homo_sapiens:0.0166959628,Macaca_mulatta:0.0030881147)100:0.0697510036)31:0.0092253261)51:0.0130681369,(Camelus_dromedarius:0.0640909513,Sus_scrofa:0.0522466128)28:0.0083309308)29:0.0061320870,Rhinolophus_ferrumequinum:0.1851609495)55:0.0130813768);"
+  },
+  {
+    "gene": "CYB5A",
+    "treefile": "(Bos_taurus:0.0983029774,(((Canis_lupus_familiaris:0.0140819731,Felis_catus:0.0236543104)47:0.0060747443,(Homo_sapiens:0.0000021529,Macaca_mulatta:0.7686793140)88:0.0904708665)44:0.0327480266,Mus_musculus:0.0875403243)58:0.0155251322,Sus_scrofa:0.0186491730);"
+  },
+  {
+    "gene": "DAP3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0625932423,Bos_taurus:0.1299552452,(((((Canis_lupus_familiaris:0.3836989897,(Felis_catus:0.0000026437,Mus_musculus:9.9098524520)98:0.2994363277)70:0.1205677232,Camelus_dromedarius:0.1007013481)39:0.0139939411,(Erinaceus_europaeus:0.2011599043,Rhinolophus_ferrumequinum:0.2877468782)41:0.0181914842)40:0.0121536878,(Homo_sapiens:0.0413251004,Macaca_mulatta:0.1784278037)100:0.1913673694)75:0.0260095207,Sus_scrofa:0.1385582284)46:0.0151942228);"
+  },
+  {
+    "gene": "DAPK3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0069812333,(Bos_taurus:0.0094540261,(Camelus_dromedarius:0.0069835670,Sus_scrofa:0.0046397618)74:0.0023082588)55:0.0000010000,(((Canis_lupus_familiaris:0.0023134796,Felis_catus:0.0189501038)44:0.0024896104,((Erinaceus_europaeus:0.1434139082,Mus_musculus:0.1469806707)91:0.0603078068,(Homo_sapiens:0.0095977733,Macaca_mulatta:0.0023090207)80:0.0096582006)83:0.0299061260)26:0.0021254108,Rhinolophus_ferrumequinum:0.0023378230)62:0.0046583599);"
+  },
+  {
+    "gene": "DAP",
+    "treefile": "(Balaenoptera_acutorostrata:0.0097836359,Bos_taurus:0.0097323171,((Canis_lupus_familiaris:0.0097536361,Sus_scrofa:0.0295494570)38:0.0000020933,((((Erinaceus_europaeus:0.0200638512,Rhinolophus_ferrumequinum:0.0262704799)50:0.0131141455,Camelus_dromedarius:0.0295095491)34:0.0000021065,(Felis_catus:0.0000021207,(Homo_sapiens:0.0602340967,Mus_musculus:0.3118489610)100:2.9506120950)72:0.0097718429)17:0.0000021738,Macaca_mulatta:0.0097749050)49:0.0098155228)66:0.0097711855);"
+  },
+  {
+    "gene": "DCN",
+    "treefile": "(Balaenoptera_acutorostrata:0.0472210625,(Bos_taurus:0.0287255736,Camelus_dromedarius:0.0158930748)70:0.0068606168,(((((Canis_lupus_familiaris:0.0080954769,Felis_catus:0.0324430746)90:0.0207619291,(Erinaceus_europaeus:0.1345810823,(Homo_sapiens:0.0129389814,Macaca_mulatta:0.0113531957)97:0.0821929853)47:0.0228622567)31:0.0054958533,Mus_musculus:0.4052233620)53:0.0090994937,Rhinolophus_ferrumequinum:0.1215959182)86:0.0191195826,Sus_scrofa:0.0166321976)67:0.0033860356);"
+  },
+  {
+    "gene": "DEPTOR",
+    "treefile": "(Balaenoptera_acutorostrata:0.1664762843,(((((Bos_taurus:0.1226138695,Canis_lupus_familiaris:0.0029353279)57:0.0030042767,Mus_musculus:0.0381928153)32:0.0035347610,Rhinolophus_ferrumequinum:0.0109708739)23:0.0029693358,(Erinaceus_europaeus:0.0356007358,(Felis_catus:0.0045184398,Camelus_dromedarius:0.0111101532)58:0.0048444278)36:0.0055927795)51:0.0027497838,(Homo_sapiens:0.0000023668,Macaca_mulatta:0.0055963842)86:0.0043181810)98:0.0651325423,Sus_scrofa:0.1375641045);"
+  },
+  {
+    "gene": "DICER1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0094673868,Bos_taurus:0.0111967429,(((((Canis_lupus_familiaris:0.0090556213,Felis_catus:0.0260984664)66:0.0029414650,((Homo_sapiens:0.0036978433,Macaca_mulatta:0.0017336102)100:0.0128358754,Mus_musculus:0.0713133169)73:0.0076343528)50:0.0010696639,Rhinolophus_ferrumequinum:0.0320599528)83:0.0056194829,Sus_scrofa:0.0860280691)48:0.0005944032,(Erinaceus_europaeus:0.2217694618,Camelus_dromedarius:0.0046076759)85:0.0164892445)93:0.0041954265);"
+  },
+  {
+    "gene": "DNAJA3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0201636732,(Bos_taurus:0.0251055084,((((Canis_lupus_familiaris:0.0275705870,Felis_catus:0.0438646964)96:0.0140440293,Rhinolophus_ferrumequinum:0.0677661005)47:0.0054273602,((Homo_sapiens:0.0152230285,Macaca_mulatta:0.0245951613)100:0.0523104425,Mus_musculus:0.0922569332)74:0.0248465492)22:0.0044199030,(Camelus_dromedarius:0.0262728420,Sus_scrofa:0.0655724388)40:0.0036156951)55:0.0063997131)42:0.0079987630,Erinaceus_europaeus:0.0869666302);"
+  },
+  {
+    "gene": "DNM1L",
+    "treefile": "(Balaenoptera_acutorostrata:0.0025449323,(((Bos_taurus:0.0038029541,(Erinaceus_europaeus:0.0467614520,Rhinolophus_ferrumequinum:0.0027467767)69:0.0023985315)55:0.0012983078,Camelus_dromedarius:0.0038299438)64:0.0000010000,((Canis_lupus_familiaris:0.0025798584,Felis_catus:0.0000010000)58:0.0012772341,(Mus_musculus:0.0131574481,Sus_scrofa:0.0025460499)44:0.0000010000)32:0.0000010000)43:0.0000010000,(Homo_sapiens:0.0000010000,Macaca_mulatta:0.0000010000)79:0.0012687660);"
+  },
+  {
+    "gene": "DRAM2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0156538175,Bos_taurus:0.0157505908,((((Canis_lupus_familiaris:0.0324166866,(Mus_musculus:0.1304367900,Rhinolophus_ferrumequinum:0.0366649243)37:0.0066596489)32:0.0063868994,((Erinaceus_europaeus:0.1253674045,Felis_catus:0.0593795819)81:0.0222755229,(Homo_sapiens:0.0000024115,Macaca_mulatta:0.1813479947)100:0.0567673552)71:0.0101492463)48:0.0107019285,Sus_scrofa:0.0316260738)37:0.0036345148,Camelus_dromedarius:0.0213125978)89:0.0228590281);"
+  },
+  {
+    "gene": "E2F1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0139697173,((Bos_taurus:0.0461406008,((Erinaceus_europaeus:0.0545391332,Mus_musculus:0.1445900430)72:0.0139783773,Sus_scrofa:0.0315051164)45:0.0081754624)22:0.0000025366,(((Canis_lupus_familiaris:0.0116703192,Felis_catus:0.0580706932)84:0.0100547961,(Homo_sapiens:0.0068993279,Macaca_mulatta:0.0046919163)100:0.0585783918)19:0.0000022275,Camelus_dromedarius:0.0069439405)37:0.0023111009)19:0.0000010000,Rhinolophus_ferrumequinum:0.0264015062);"
+  },
+  {
+    "gene": "EEF2K",
+    "treefile": "(Balaenoptera_acutorostrata:0.0377084863,Bos_taurus:0.0334258471,((((((Canis_lupus_familiaris:0.0291267123,Felis_catus:0.0147170857)86:0.0090151745,Rhinolophus_ferrumequinum:0.0837798992)59:0.0050816974,((Homo_sapiens:0.0185577414,Macaca_mulatta:0.0114168036)100:0.0244482566,Mus_musculus:0.0960880212)82:0.0144876187)73:0.0151041875,Camelus_dromedarius:0.0350682707)44:0.0050592980,Sus_scrofa:0.0393999216)67:0.0140573002,Erinaceus_europaeus:0.1336942944)87:0.0104415366);"
+  },
+  {
+    "gene": "EEF2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0023445354,Bos_taurus:0.0011831546,(((Canis_lupus_familiaris:0.0000010000,Felis_catus:0.0011792061)87:0.0011561668,((((Erinaceus_europaeus:0.0034897090,Mus_musculus:0.0060407845)45:0.0011599685,(Homo_sapiens:0.0011584539,Macaca_mulatta:0.0000010000)81:0.0011664407)46:0.0011603846,Camelus_dromedarius:0.0023247273)24:0.0000010000,Sus_scrofa:0.0000010000)17:0.0000010000)54:0.0000010000,Rhinolophus_ferrumequinum:0.0046994382)52:0.0023746316);"
+  },
+  {
+    "gene": "EIF2AK3",
+    "treefile": "(Balaenoptera_acutorostrata:0.0296952202,Bos_taurus:0.0484474258,((((((Canis_lupus_familiaris:0.0327199605,Felis_catus:0.0289798013)99:0.0148183162,Rhinolophus_ferrumequinum:0.0782889098)29:0.0025061176,((Homo_sapiens:0.0104266729,Macaca_mulatta:0.0136168594)100:0.0278513365,Mus_musculus:0.1246354819)64:0.0083918069)55:0.0055044559,Erinaceus_europaeus:0.0680733511)100:0.0212794012,Sus_scrofa:0.0406081476)73:0.0046417235,Camelus_dromedarius:0.0453440630)75:0.0070643763);"
+  },
+  {
+    "gene": "EIF4EBP1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0715681003,((Bos_taurus:0.0269850528,(((Canis_lupus_familiaris:0.0267938549,(Homo_sapiens:0.0084555882,(Macaca_mulatta:0.0000027012,Mus_musculus:0.1017284070)64:0.0183735352)94:0.0285858058)20:0.0000010000,(Erinaceus_europaeus:0.0278351969,Rhinolophus_ferrumequinum:0.0295911072)51:0.0085718536)33:0.0000021108,Felis_catus:0.0583121264)67:0.0189769059)66:0.0090802404,Camelus_dromedarius:0.0186399263)73:0.0116327459,Sus_scrofa:0.0267379387);"
+  },
+  {
+    "gene": "EIF4G1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0160872230,Bos_taurus:0.0233299819,(((((Canis_lupus_familiaris:0.0121486060,Felis_catus:0.0130189036)100:0.0112550976,((Homo_sapiens:0.0077238009,Macaca_mulatta:0.0054810342)100:0.0155811797,Mus_musculus:0.0793017242)72:0.0082814226)39:0.0018104711,(Erinaceus_europaeus:0.0715156509,Rhinolophus_ferrumequinum:0.0449355048)62:0.0032884191)98:0.0080422902,Camelus_dromedarius:0.0211951935)79:0.0040080267,Sus_scrofa:0.0262341731)97:0.0064762532);"
+  },
+  {
+    "gene": "EIF4G2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0189226355,(((Bos_taurus:0.0000010086,Homo_sapiens:0.0000010086)49:0.0000010086,Mus_musculus:0.7124089983)45:0.0863783191,(Camelus_dromedarius:0.1102414436,(Rhinolophus_ferrumequinum:0.0000024016,Sus_scrofa:0.4187284797)51:0.0000023241)20:0.0000026365)28:0.0661200587,((Canis_lupus_familiaris:0.0000029626,(Erinaceus_europaeus:0.2442311884,Felis_catus:0.3679446498)80:0.1561110469)84:0.1936428856,Macaca_mulatta:0.0296843090)38:0.0412215642);"
+  },
+  {
+    "gene": "EP300",
+    "treefile": "(Balaenoptera_acutorostrata:0.0202641843,Bos_taurus:0.0155541757,(((((Canis_lupus_familiaris:0.0073843466,Felis_catus:0.0047177938)99:0.0047852065,(Erinaceus_europaeus:0.0333660940,Rhinolophus_ferrumequinum:0.0192905846)44:0.0014953274)27:0.0007909816,((Homo_sapiens:0.0051143326,Macaca_mulatta:0.0028051822)100:0.0148668435,Mus_musculus:0.0475912704)98:0.0072874402)92:0.0039318212,Camelus_dromedarius:0.0123798817)45:0.0006463356,Sus_scrofa:0.0144795381)100:0.0072378808);"
+  },
+  {
+    "gene": "EPHB2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0010256022,((((Bos_taurus:0.0019970472,Canis_lupus_familiaris:0.0010199536)52:0.0000010000,Sus_scrofa:0.0000010000)55:0.0000010000,Felis_catus:0.0030118794)55:0.0009912278,((Camelus_dromedarius:0.0009911363,Rhinolophus_ferrumequinum:0.0039976946)15:0.0000010000,((Homo_sapiens:0.0010005835,Macaca_mulatta:0.0009934208)59:0.0000010000,Mus_musculus:0.0050681133)65:0.0009940222)24:0.0000010000)56:0.0009622843,Erinaceus_europaeus:0.0093925509);"
+  },
+  {
+    "gene": "EPM2A",
+    "treefile": "(Balaenoptera_acutorostrata:0.0206820261,(Bos_taurus:0.0189923363,Camelus_dromedarius:0.0264217235)52:0.0111966371,(((Canis_lupus_familiaris:0.1572388128,(((Homo_sapiens:0.0032088317,Macaca_mulatta:0.0160518109)96:0.0161069556,Mus_musculus:0.1111316765)84:0.0127035484,Rhinolophus_ferrumequinum:0.0231036418)39:0.0011618668)44:0.0053406677,(Erinaceus_europaeus:0.1552267132,Felis_catus:0.0096135564)22:0.0000020183)73:0.0087141886,Sus_scrofa:0.0494939626)47:0.0067590493);"
+  },
+  {
+    "gene": "ERN1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0227175214,Bos_taurus:0.0233259496,((((Canis_lupus_familiaris:0.0124452811,Felis_catus:0.0288371789)95:0.0078718121,(Erinaceus_europaeus:0.0769000887,(((Homo_sapiens:0.0021879988,Macaca_mulatta:0.0088633027)100:0.0211738344,Mus_musculus:0.0629129087)84:0.0060218163,Rhinolophus_ferrumequinum:0.0254020186)59:0.0014958765)57:0.0031247324)97:0.0096766968,Sus_scrofa:0.0349002908)72:0.0051492159,Camelus_dromedarius:0.0252632904)56:0.0033468881);"
+  },
+  {
+    "gene": "EXOC2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0339657958,Bos_taurus:0.0346720591,(((((Canis_lupus_familiaris:0.0169723343,Felis_catus:0.0113081146)50:0.0041739664,(Erinaceus_europaeus:0.0370699551,((Homo_sapiens:0.0034267419,Macaca_mulatta:0.0090571410)99:0.0125197995,Mus_musculus:0.0982444602)93:0.0136827439)17:0.0000020139)80:0.0103135926,Rhinolophus_ferrumequinum:0.0261425486)100:0.0430912898,Sus_scrofa:0.0703031566)74:0.0046925697,Camelus_dromedarius:0.1090338918)79:0.0079468035);"
+  },
+  {
+    "gene": "FADD",
+    "treefile": "(Balaenoptera_acutorostrata:0.0568825052,(Bos_taurus:0.1626685724,Erinaceus_europaeus:0.7473168043)42:0.0764065599,((((Canis_lupus_familiaris:0.1095709684,Felis_catus:0.1639024151)63:0.0439014405,(((Homo_sapiens:0.0286875261,Macaca_mulatta:0.0337580784)97:0.0834136842,Mus_musculus:0.3981675799)88:0.1365073889,Rhinolophus_ferrumequinum:0.2458004894)41:0.0256150362)43:0.0514966331,Sus_scrofa:0.0739987099)25:0.0136683820,Camelus_dromedarius:0.1038453148)34:0.0291024293);"
+  },
+  {
+    "gene": "FAS",
+    "treefile": "(Balaenoptera_acutorostrata:0.0909117153,Bos_taurus:0.3480955306,((((((Canis_lupus_familiaris:0.5576487441,Felis_catus:0.2544032991)94:0.1375747795,(Homo_sapiens:0.1385765418,Macaca_mulatta:0.1426542212)100:0.5115267073)25:0.0473067262,(Erinaceus_europaeus:0.8164195617,Rhinolophus_ferrumequinum:0.2671474597)56:0.0840251724)52:0.0780939870,Mus_musculus:1.1566782219)64:0.0934068556,Sus_scrofa:0.2649444748)45:0.0300676660,Camelus_dromedarius:0.2399043264)91:0.0666914278);"
+  },
+  {
+    "gene": "FBXL20",
+    "treefile": "(Balaenoptera_acutorostrata:0.0046450456,((((((Bos_taurus:0.0000000000,Felis_catus:0.0000000000):0.0000000000,Sus_scrofa:0.0000000000):0.0000000000,Camelus_dromedarius:0.0000000000):0.0000000000,Homo_sapiens:0.0000000000):0.0000000000,Macaca_mulatta:0.0000000000):0.0000010000,(Canis_lupus_familiaris:0.0000010000,(Mus_musculus:0.0023184885,Rhinolophus_ferrumequinum:0.0071635786)23:0.0000010000)17:0.0000010000)38:0.0000023669,Erinaceus_europaeus:0.0952246097);"
+  },
+  {
+    "gene": "FBXL2",
+    "treefile": "(Balaenoptera_acutorostrata:0.1143875691,((((((Bos_taurus:3.3878069744,Mus_musculus:0.2906012171)65:0.1534265123,Macaca_mulatta:0.0000024417)64:0.0266486199,Homo_sapiens:0.0467388038)86:0.1344891799,(Canis_lupus_familiaris:0.0000009999,Felis_catus:0.2603831936)60:0.2122267480)41:0.0676900909,Erinaceus_europaeus:0.1570312687)26:0.0000025871,Rhinolophus_ferrumequinum:0.2747297250)37:0.0000022473,(Camelus_dromedarius:0.2153927208,Sus_scrofa:0.2949002673)57:0.0692397119);"
+  },
+  {
+    "gene": "FBXO7",
+    "treefile": "(Balaenoptera_acutorostrata:0.0226091566,Bos_taurus:0.0865554520,(((((Canis_lupus_familiaris:0.0635121198,Felis_catus:0.0469019302)100:0.0369669539,Rhinolophus_ferrumequinum:0.0708237538)11:0.0017160384,(Erinaceus_europaeus:0.1507388195,((Homo_sapiens:0.0369421531,Macaca_mulatta:0.0137295116)100:0.0839569518,Mus_musculus:0.2674552373)81:0.0221997711)45:0.0040909500)23:0.0062557621,Camelus_dromedarius:0.0168090923)47:0.0050188847,Sus_scrofa:0.0294483185)56:0.0077950292);"
+  },
+  {
+    "gene": "FIS1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0067964335,(Bos_taurus:0.1079363944,((((Canis_lupus_familiaris:0.0000010000,Rhinolophus_ferrumequinum:0.0205367179)36:0.0000010000,Felis_catus:0.0204721611)71:0.0067704119,Erinaceus_europaeus:0.0484595821)41:0.0000010000,((Homo_sapiens:0.0000010000,Macaca_mulatta:0.0000010000)63:0.0000010000,Mus_musculus:0.0413209852)42:0.0067803340)76:0.0136243736)56:0.0000010000,Sus_scrofa:0.0068118754);"
+  },
+  {
+    "gene": "FLCN",
+    "treefile": "(Balaenoptera_acutorostrata:0.0250174872,(Bos_taurus:0.0224093269,Sus_scrofa:0.0675879786)65:0.0092023475,((((Canis_lupus_familiaris:0.0062881742,Felis_catus:0.0147549996)81:0.0089559331,(Erinaceus_europaeus:0.2376818807,((Homo_sapiens:0.0068165510,Macaca_mulatta:0.0074172569)100:0.0381964865,Rhinolophus_ferrumequinum:0.0306482676)53:0.0080076692)35:0.0032227003)33:0.0000021244,Mus_musculus:0.0681456258)82:0.0126153712,Camelus_dromedarius:0.0437684713)66:0.0079684231);"
+  },
+  {
+    "gene": "FN1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0366967929,Bos_taurus:0.0197900936,((((Canis_lupus_familiaris:0.0179906739,Felis_catus:0.0130860723)80:0.0045677975,((Erinaceus_europaeus:0.0984657733,((Homo_sapiens:0.0062485290,Macaca_mulatta:0.0139531121)100:0.0285824822,Mus_musculus:0.0582184880)50:0.0021800135)77:0.0069521493,Rhinolophus_ferrumequinum:0.0532805172)44:0.0031483976)89:0.0063955393,Sus_scrofa:0.0188015675)47:0.0013882774,Camelus_dromedarius:0.0185477643)49:0.0025133771);"
+  },
+  {
+    "gene": "FUNDC1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0064064911,Bos_taurus:0.0064067790,((((((Canis_lupus_familiaris:0.0000019138,Felis_catus:0.0064150997)52:0.0000019142,Rhinolophus_ferrumequinum:0.0196200830)33:0.0064290689,Mus_musculus:0.0196558402)50:0.0064681125,(Homo_sapiens:0.0000019138,Macaca_mulatta:0.0269544913)86:0.0132106596)47:0.0129676747,Sus_scrofa:0.0000019138)38:0.0063956397,(Erinaceus_europaeus:0.2215379909,Camelus_dromedarius:0.0063459286)59:0.0065397267)40:0.0000019142);"
+  },
+  {
+    "gene": "GAA",
+    "treefile": "(Balaenoptera_acutorostrata:0.0454500481,Bos_taurus:0.1100986338,(((((Canis_lupus_familiaris:0.0830882662,Felis_catus:0.0733233069)100:0.0447979955,(Erinaceus_europaeus:0.3212117122,((Homo_sapiens:0.0154144712,Macaca_mulatta:0.0378199383)100:0.0709498018,Mus_musculus:0.2323902021)66:0.0291310179)90:0.0251341705)55:0.0050516529,Rhinolophus_ferrumequinum:0.0850687870)100:0.0260464559,Camelus_dromedarius:0.0972533909)72:0.0067040823,Sus_scrofa:0.0902358935)78:0.0146063641);"
+  },
+  {
+    "gene": "GAB1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0100426856,Bos_taurus:0.0214235404,(((((Canis_lupus_familiaris:0.0113974481,Felis_catus:0.0054515660)94:0.0062838820,Rhinolophus_ferrumequinum:0.0173201319)59:0.0010967720,(Homo_sapiens:0.0102541655,Macaca_mulatta:0.0192029458)100:0.0432250725)34:0.0013471918,Camelus_dromedarius:0.0146635289)56:0.0030638648,((Erinaceus_europaeus:0.1285423933,Mus_musculus:0.0799450911)72:0.0146803004,Sus_scrofa:0.0288940583)71:0.0100912831)76:0.0041427099);"
+  },
+  {
+    "gene": "GABARAPL1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0000000000,(((((((Bos_taurus:0.0000010000,(Homo_sapiens:3.2254535209,Sus_scrofa:0.0278219886)39:0.0000021640)34:0.0000010000,Camelus_dromedarius:0.0000010000):0.0000010000,Erinaceus_europaeus:0.0000000000):0.0000000000,Macaca_mulatta:0.0000000000):0.0000000000,Canis_lupus_familiaris:0.0000000000):0.0000000000,Mus_musculus:0.0000000000):0.0000000000,Rhinolophus_ferrumequinum:0.0000000000):0.0000000000,Felis_catus:0.0000000000);"
+  },
+  {
+    "gene": "GABARAPL2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0000000000,((((((((Bos_taurus:0.0000010000,Canis_lupus_familiaris:0.0000010000)30:0.0000010000,Felis_catus:0.0000010000)38:0.0000010000,Erinaceus_europaeus:0.0085597709):0.0000010000,Mus_musculus:0.0000000000):0.0000000000,Camelus_dromedarius:0.0000000000):0.0000000000,Macaca_mulatta:0.0000000000):0.0000000000,Rhinolophus_ferrumequinum:0.0000000000):0.0000000000,Sus_scrofa:0.0000000000):0.0000000000,Homo_sapiens:0.0000000000);"
+  },
+  {
+    "gene": "GABBR2",
+    "treefile": "(Balaenoptera_acutorostrata:0.0042552410,((Bos_taurus:0.0037243968,Mus_musculus:0.0166591487)53:0.0016362465,(((Canis_lupus_familiaris:0.0032276787,(Homo_sapiens:0.0000010000,Macaca_mulatta:0.0010513989)80:0.0010473408)27:0.0000010000,Felis_catus:0.0000010000)33:0.0000010000,(Erinaceus_europaeus:0.0097995577,Rhinolophus_ferrumequinum:0.0119840209)79:0.0025647343)69:0.0010541634)35:0.0000010000,(Camelus_dromedarius:0.0032016767,Sus_scrofa:0.0031943938)44:0.0010759312);"
+  },
+  {
+    "gene": "GHRL",
+    "treefile": "(Balaenoptera_acutorostrata:0.1186376510,Bos_taurus:0.3650130798,(((((Canis_lupus_familiaris:0.1083654512,Felis_catus:0.0608688503)77:0.0683269932,Rhinolophus_ferrumequinum:0.0767500370)62:0.0235970551,((Erinaceus_europaeus:0.4728823476,Mus_musculus:0.0767703711)50:0.0247831810,(Homo_sapiens:0.0235376379,Macaca_mulatta:0.0274601614)97:0.0824089146)77:0.0463062867)79:0.0503280635,Camelus_dromedarius:0.2517344792)48:0.0168170627,Sus_scrofa:0.1704228901)57:0.0202123112);"
+  },
+  {
+    "gene": "GJA4",
+    "treefile": "(Balaenoptera_acutorostrata:0.0091180321,(((Bos_taurus:0.0239231901,Rhinolophus_ferrumequinum:0.1817088001)15:0.0000024942,Sus_scrofa:0.0149060196)25:0.0065959249,Camelus_dromedarius:0.0257760811)26:0.0041680408,(((Erinaceus_europaeus:0.1088441747,(Homo_sapiens:0.0062806966,Macaca_mulatta:0.0062423131)77:0.0080130162)41:0.0124849950,Mus_musculus:0.1136133583)31:0.0066370532,Felis_catus:0.0207102792)34:0.0130743520);"
+  },
+  {
+    "gene": "ULK1",
+    "treefile": "(Balaenoptera_acutorostrata:0.0334811293,Bos_taurus:0.0171248141,((((Canis_lupus_familiaris:0.0171347716,Felis_catus:0.0305876452)98:0.0094206127,((Erinaceus_europaeus:0.0885623841,((Homo_sapiens:0.0103472209,Macaca_mulatta:0.0126253576)100:0.0453703526,Mus_musculus:0.0659038292)97:0.0155898481)92:0.0104614156,Rhinolophus_ferrumequinum:0.0392003498)81:0.0047273955)100:0.0117358771,Camelus_dromedarius:0.0180342618)81:0.0025908172,Sus_scrofa:0.0107273258)77:0.0017994586);"
+  }
+]

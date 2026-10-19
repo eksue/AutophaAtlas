@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yxn.data.dao.DrugTargetDao">
+
+  <!-- 映射 DrugTarget 实体字段 -->
+  <resultMap id="DrugTargetMap" type="com.yxn.data.entity.DrugTarget">
+    <result property="drugbankId" column="drugbank_id" jdbcType="VARCHAR"/>
+    <result property="drugName" column="drug_name" jdbcType="VARCHAR"/>
+    <result property="drugType" column="drug_type" jdbcType="VARCHAR"/>
+    <result property="approved" column="approved" jdbcType="VARCHAR"/>
+    <result property="targetName" column="target_name" jdbcType="VARCHAR"/>
+    <result property="organism" column="organism" jdbcType="VARCHAR"/>
+    <result property="action" column="action" jdbcType="VARCHAR"/>
+    <result property="geneName" column="gene_name" jdbcType="VARCHAR"/>
+    <result property="uniprotId" column="uniprot_id" jdbcType="VARCHAR"/>
+    <result property="polypeptideName" column="polypeptide_name" jdbcType="VARCHAR"/>
+    <result property="polypeptideId" column="polypeptide_id" jdbcType="VARCHAR"/>
+  </resultMap>
+
+  <!-- 模糊查询 -->
+  <select id="findByGeneLike" resultMap="DrugTargetMap">
+    SELECT
+      drugbank_id,
+      drug_name,
+      drug_type,
+      approved,
+      target_name,
+      organism,
+      `action`,
+      gene_name,
+      uniprot_id,
+      polypeptide_name,
+      polypeptide_id
+    FROM drug_targets
+    WHERE gene_name LIKE CONCAT('%', #{gene}, '%')
+  </select>
+
+  <select id="findByDrugNameLike" resultType="com.yxn.data.entity.DrugTarget">
+    SELECT
+      drugbank_id AS drugbankId,
+      drug_name AS drugName,
+      drug_type AS drugType,
+      approved,
+      target_name AS targetName,
+      organism,
+      action,
+      gene_name AS geneName,
+      uniprot_id AS uniprotId,
+      polypeptide_name AS polypeptideName,
+      polypeptide_id AS polypeptideId
+    FROM drug_targets
+    WHERE drug_name LIKE CONCAT('%', #{drugName}, '%')
+  </select>
+
+
+</mapper>

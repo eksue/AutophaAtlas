@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yxn.data.dao.GeneSequenceDao">
+
+  <resultMap id="GeneSequenceMap" type="com.yxn.data.entity.GeneSequence">
+    <result property="geneName" column="gene_name" jdbcType="VARCHAR"/>
+    <result property="Homo_sapiens" column="Homo_sapiens" jdbcType="LONGVARCHAR"/>
+    <result property="Mus_musculus" column="Mus_musculus" jdbcType="LONGVARCHAR"/>
+    <result property="Rattus_norvegicus" column="Rattus_norvegicus" jdbcType="LONGVARCHAR"/>
+    <result property="Bos_taurus" column="Bos_taurus" jdbcType="LONGVARCHAR"/>
+    <result property="Gallus_gallus" column="Gallus_gallus" jdbcType="LONGVARCHAR"/>
+    <result property="Sus_scrofa" column="Sus_scrofa" jdbcType="LONGVARCHAR"/>
+    <result property="Canis_lupus_familiaris" column="Canis_lupus_familiaris" jdbcType="LONGVARCHAR"/>
+    <result property="Felis_catus" column="Felis_catus" jdbcType="LONGVARCHAR"/>
+    <result property="Macaca_mulatta" column="Macaca_mulatta" jdbcType="LONGVARCHAR"/>
+    <result property="Balaenoptera_acutorostrata" column="Balaenoptera_acutorostrata" jdbcType="LONGVARCHAR"/>
+    <result property="Erinaceus_europaeus" column="Erinaceus_europaeus" jdbcType="LONGVARCHAR"/>
+    <result property="Hippopotamus_amphibius" column="Hippopotamus_amphibius" jdbcType="LONGVARCHAR"/>
+    <result property="Rhinolophus_ferrumequinum" column="Rhinolophus_ferrumequinum" jdbcType="LONGVARCHAR"/>
+    <result property="Camelus_dromedarius" column="Camelus_dromedarius" jdbcType="LONGVARCHAR"/>
+  </resultMap>
+
+  <select id="GeneQueryGene" resultMap="GeneSequenceMap" parameterType="string">
+    SELECT
+      gene_name,
+      Homo_sapiens,
+      Mus_musculus,
+      Rattus_norvegicus,
+      Bos_taurus,
+      Gallus_gallus,
+      Sus_scrofa,
+      Canis_lupus_familiaris,
+      Felis_catus,
+      Macaca_mulatta,
+      Balaenoptera_acutorostrata,
+      Erinaceus_europaeus,
+      Hippopotamus_amphibius,
+      Rhinolophus_ferrumequinum,
+      Camelus_dromedarius
+    FROM gene_sequences
+    WHERE gene_name = #{gene}
+      LIMIT 1
+  </select>
+
+</mapper>

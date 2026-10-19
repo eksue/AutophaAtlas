@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yxn.data.dao.SLDao">
+
+  <resultMap id="SLMap" type="com.yxn.data.entity.SLInteraction">
+    <result column="GeneA" property="GeneA" />
+    <result column="GeneB" property="GeneB" />
+    <result column="GEMINIsensitive" property="GEMINIsensitive" />
+    <result column="cell_line" property="Cellline" />
+  </resultMap>
+
+  <!-- 分页查询：按 gene 在 gene_a 或 gene_b 中模糊匹配（不区分大小写） -->
+  <select id="searchByGeneAll" resultMap="SLMap">
+    SELECT *
+    FROM SLInteractions
+    WHERE
+      (LOWER(GeneA) LIKE CONCAT('%', LOWER(#{gene}), '%')
+        OR LOWER(GeneB) LIKE CONCAT('%', LOWER(#{gene}), '%'))
+    ORDER BY GEMINIsensitive DESC
+  </select>
+
+  <select id="countByGene" resultType="int">
+    SELECT COUNT(1)
+    FROM SLInteractions
+    WHERE
+      (LOWER(GeneA) LIKE CONCAT('%', LOWER(#{gene}), '%')
+        OR LOWER(GeneB) LIKE CONCAT('%', LOWER(#{gene}), '%'))
+  </select>
+
+  <insert id="insertSL" parameterType="com.yxn.data.entity.SLInteraction">
+    INSERT INTO SLInteractions (GeneA, GeneB, GEMINIsensitive, Cellline)
+    VALUES (#{geneA}, #{geneB}, #{geminiSensitive}, #{cellLine}, NOW())
+  </insert>
+
+</mapper>

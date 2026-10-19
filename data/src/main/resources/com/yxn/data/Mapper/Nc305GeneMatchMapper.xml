@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yxn.data.dao.Nc305GeneMatchDao">
+
+  <resultMap id="BaseResultMap" type="com.yxn.data.entity.Nc305GeneMatch">
+    <id property="id" column="id" />
+    <result property="miRTarBaseID" column="miRTarBase ID"/>
+    <result property="miRNA" column="miRNA"/>
+    <result property="speciesMiRNA" column="Species (miRNA)"/>
+    <result property="targetGene" column="Target Gene"/>
+    <result property="targetEntrez" column="Target Gene (Entrez ID)"/>
+    <result property="speciesTarget" column="Species (Target Gene)"/>
+    <result property="experiments" column="Experiments"/>
+    <result property="supportType" column="Support Type"/>
+    <result property="referencesPMID" column="References (PMID)"/>
+    <result property="targetNorm" column="__TargetNorm"/>
+    <result property="speciesNorm" column="__Species"/>
+  </resultMap>
+
+  <!-- 按物种匹配 (精确匹配 __Species 或 Species(Target Gene)) -->
+  <select id="selectBySpecies" resultMap="BaseResultMap" parameterType="string">
+    SELECT *
+    FROM nc305geneMatchestable
+    WHERE `Species (Target Gene)` = #{species}
+  </select>
+
+  <!-- 按 target gene (case-insensitive) -->
+  <!-- 推荐使用 __TargetNorm 列（已预处理为大写） -->
+  <select id="selectByTargetGene" resultMap="BaseResultMap" parameterType="string">
+    SELECT *
+    FROM nc305geneMatchestable
+    WHERE `__TargetNorm` = #{targetNorm}
+  </select>
+
+  <!-- 按 miRNA 模糊匹配（包含），参数应为 '%miR-21%' -->
+  <select id="selectByMiRNA" resultMap="BaseResultMap" parameterType="string">
+    SELECT *
+    FROM nc305geneMatchestable
+    WHERE miRNA LIKE #{mirLike}
+  </select>
+
+</mapper>

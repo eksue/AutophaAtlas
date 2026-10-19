@@ -1,0 +1,2844 @@
+{
+  "nodes": [
+    {
+      "id": "Etanercept",
+      "name": "Etanercept",
+      "category": "drug"
+    },
+    {
+      "id": "TNF",
+      "name": "TNF",
+      "category": "gene"
+    },
+    {
+      "id": "Alteplase",
+      "name": "Alteplase",
+      "category": "drug"
+    },
+    {
+      "id": "PLG",
+      "name": "PLG",
+      "category": "gene"
+    },
+    {
+      "id": "Urokinase",
+      "name": "Urokinase",
+      "category": "drug"
+    },
+    {
+      "id": "Reteplase",
+      "name": "Reteplase",
+      "category": "drug"
+    },
+    {
+      "id": "Anistreplase",
+      "name": "Anistreplase",
+      "category": "drug"
+    },
+    {
+      "id": "Tenecteplase",
+      "name": "Tenecteplase",
+      "category": "drug"
+    },
+    {
+      "id": "Palifermin",
+      "name": "Palifermin",
+      "category": "drug"
+    },
+    {
+      "id": "HSPG2",
+      "name": "HSPG2",
+      "category": "gene"
+    },
+    {
+      "id": "Adalimumab",
+      "name": "Adalimumab",
+      "category": "drug"
+    },
+    {
+      "id": "Infliximab",
+      "name": "Infliximab",
+      "category": "drug"
+    },
+    {
+      "id": "Hyaluronidase (ovine)",
+      "name": "Hyaluronidase (ovine)",
+      "category": "drug"
+    },
+    {
+      "id": "TGFB1",
+      "name": "TGFB1",
+      "category": "gene"
+    },
+    {
+      "id": "Streptokinase",
+      "name": "Streptokinase",
+      "category": "drug"
+    },
+    {
+      "id": "Pyruvic acid",
+      "name": "Pyruvic acid",
+      "category": "drug"
+    },
+    {
+      "id": "PKM",
+      "name": "PKM",
+      "category": "gene"
+    },
+    {
+      "id": "Choline",
+      "name": "Choline",
+      "category": "drug"
+    },
+    {
+      "id": "PLD2",
+      "name": "PLD2",
+      "category": "gene"
+    },
+    {
+      "id": "PLD1",
+      "name": "PLD1",
+      "category": "gene"
+    },
+    {
+      "id": "Glycine",
+      "name": "Glycine",
+      "category": "drug"
+    },
+    {
+      "id": "GPR18",
+      "name": "GPR18",
+      "category": "gene"
+    },
+    {
+      "id": "Baclofen",
+      "name": "Baclofen",
+      "category": "drug"
+    },
+    {
+      "id": "GABBR2",
+      "name": "GABBR2",
+      "category": "gene"
+    },
+    {
+      "id": "Caffeine",
+      "name": "Caffeine",
+      "category": "drug"
+    },
+    {
+      "id": "PRKDC",
+      "name": "PRKDC",
+      "category": "gene"
+    },
+    {
+      "id": "PIK3CA",
+      "name": "PIK3CA",
+      "category": "gene"
+    },
+    {
+      "id": "PIK3CB",
+      "name": "PIK3CB",
+      "category": "gene"
+    },
+    {
+      "id": "ITPR1",
+      "name": "ITPR1",
+      "category": "gene"
+    },
+    {
+      "id": "Reserpine",
+      "name": "Reserpine",
+      "category": "drug"
+    },
+    {
+      "id": "BIRC5",
+      "name": "BIRC5",
+      "category": "gene"
+    },
+    {
+      "id": "Aminosalicylic acid",
+      "name": "Aminosalicylic acid",
+      "category": "drug"
+    },
+    {
+      "id": "CHUK",
+      "name": "CHUK",
+      "category": "gene"
+    },
+    {
+      "id": "Mesalazine",
+      "name": "Mesalazine",
+      "category": "drug"
+    },
+    {
+      "id": "IKBKB",
+      "name": "IKBKB",
+      "category": "gene"
+    },
+    {
+      "id": "NOS2",
+      "name": "NOS2",
+      "category": "gene"
+    },
+    {
+      "id": "Methysergide",
+      "name": "Methysergide",
+      "category": "drug"
+    },
+    {
+      "id": "HTR2B",
+      "name": "HTR2B",
+      "category": "gene"
+    },
+    {
+      "id": "Cabergoline",
+      "name": "Cabergoline",
+      "category": "drug"
+    },
+    {
+      "id": "Acarbose",
+      "name": "Acarbose",
+      "category": "drug"
+    },
+    {
+      "id": "GAA",
+      "name": "GAA",
+      "category": "gene"
+    },
+    {
+      "id": "Tranexamic acid",
+      "name": "Tranexamic acid",
+      "category": "drug"
+    },
+    {
+      "id": "Zolmitriptan",
+      "name": "Zolmitriptan",
+      "category": "drug"
+    },
+    {
+      "id": "Dihydroergotamine",
+      "name": "Dihydroergotamine",
+      "category": "drug"
+    },
+    {
+      "id": "Pimecrolimus",
+      "name": "Pimecrolimus",
+      "category": "drug"
+    },
+    {
+      "id": "MTOR",
+      "name": "MTOR",
+      "category": "gene"
+    },
+    {
+      "id": "Pyrazinamide",
+      "name": "Pyrazinamide",
+      "category": "drug"
+    },
+    {
+      "id": "fas",
+      "name": "fas",
+      "category": "gene"
+    },
+    {
+      "id": "Methylergometrine",
+      "name": "Methylergometrine",
+      "category": "drug"
+    },
+    {
+      "id": "Sapropterin",
+      "name": "Sapropterin",
+      "category": "drug"
+    },
+    {
+      "id": "NOS3",
+      "name": "NOS3",
+      "category": "gene"
+    },
+    {
+      "id": "Clozapine",
+      "name": "Clozapine",
+      "category": "drug"
+    },
+    {
+      "id": "Treprostinil",
+      "name": "Treprostinil",
+      "category": "drug"
+    },
+    {
+      "id": "PTGER2",
+      "name": "PTGER2",
+      "category": "gene"
+    },
+    {
+      "id": "Amlodipine",
+      "name": "Amlodipine",
+      "category": "drug"
+    },
+    {
+      "id": "SMPD1",
+      "name": "SMPD1",
+      "category": "gene"
+    },
+    {
+      "id": "Sorafenib",
+      "name": "Sorafenib",
+      "category": "drug"
+    },
+    {
+      "id": "KDR",
+      "name": "KDR",
+      "category": "gene"
+    },
+    {
+      "id": "Cyproheptadine",
+      "name": "Cyproheptadine",
+      "category": "drug"
+    },
+    {
+      "id": "Nitric Oxide",
+      "name": "Nitric Oxide",
+      "category": "drug"
+    },
+    {
+      "id": "Lansoprazole",
+      "name": "Lansoprazole",
+      "category": "drug"
+    },
+    {
+      "id": "MAPT",
+      "name": "MAPT",
+      "category": "gene"
+    },
+    {
+      "id": "Chlorpromazine",
+      "name": "Chlorpromazine",
+      "category": "drug"
+    },
+    {
+      "id": "Miglitol",
+      "name": "Miglitol",
+      "category": "drug"
+    },
+    {
+      "id": "Triflupromazine",
+      "name": "Triflupromazine",
+      "category": "drug"
+    },
+    {
+      "id": "Aminocaproic acid",
+      "name": "Aminocaproic acid",
+      "category": "drug"
+    },
+    {
+      "id": "Amoxapine",
+      "name": "Amoxapine",
+      "category": "drug"
+    },
+    {
+      "id": "Fenfluramine",
+      "name": "Fenfluramine",
+      "category": "drug"
+    },
+    {
+      "id": "Lisuride",
+      "name": "Lisuride",
+      "category": "drug"
+    },
+    {
+      "id": "Chloroquine",
+      "name": "Chloroquine",
+      "category": "drug"
+    },
+    {
+      "id": "Rifabutin",
+      "name": "Rifabutin",
+      "category": "drug"
+    },
+    {
+      "id": "HSP90AA1",
+      "name": "HSP90AA1",
+      "category": "gene"
+    },
+    {
+      "id": "Imatinib",
+      "name": "Imatinib",
+      "category": "drug"
+    },
+    {
+      "id": "ABL1",
+      "name": "ABL1",
+      "category": "gene"
+    },
+    {
+      "id": "Astemizole",
+      "name": "Astemizole",
+      "category": "drug"
+    },
+    {
+      "id": "Epinephrine",
+      "name": "Epinephrine",
+      "category": "drug"
+    },
+    {
+      "id": "Ergotamine",
+      "name": "Ergotamine",
+      "category": "drug"
+    },
+    {
+      "id": "Apomorphine",
+      "name": "Apomorphine",
+      "category": "drug"
+    },
+    {
+      "id": "Paroxetine",
+      "name": "Paroxetine",
+      "category": "drug"
+    },
+    {
+      "id": "Nedocromil",
+      "name": "Nedocromil",
+      "category": "drug"
+    },
+    {
+      "id": "Deferoxamine",
+      "name": "Deferoxamine",
+      "category": "drug"
+    },
+    {
+      "id": "APP",
+      "name": "APP",
+      "category": "gene"
+    },
+    {
+      "id": "Tretinoin",
+      "name": "Tretinoin",
+      "category": "drug"
+    },
+    {
+      "id": "PDK4",
+      "name": "PDK4",
+      "category": "gene"
+    },
+    {
+      "id": "Alprostadil",
+      "name": "Alprostadil",
+      "category": "drug"
+    },
+    {
+      "id": "Estradiol",
+      "name": "Estradiol",
+      "category": "drug"
+    },
+    {
+      "id": "BECN1",
+      "name": "BECN1",
+      "category": "gene"
+    },
+    {
+      "id": "Sulfasalazine",
+      "name": "Sulfasalazine",
+      "category": "drug"
+    },
+    {
+      "id": "Minaprine",
+      "name": "Minaprine",
+      "category": "drug"
+    },
+    {
+      "id": "Donepezil",
+      "name": "Donepezil",
+      "category": "drug"
+    },
+    {
+      "id": "NOS1",
+      "name": "NOS1",
+      "category": "gene"
+    },
+    {
+      "id": "Pseudoephedrine",
+      "name": "Pseudoephedrine",
+      "category": "drug"
+    },
+    {
+      "id": "IL2",
+      "name": "IL2",
+      "category": "gene"
+    },
+    {
+      "id": "Sirolimus",
+      "name": "Sirolimus",
+      "category": "drug"
+    },
+    {
+      "id": "Dinoprostone",
+      "name": "Dinoprostone",
+      "category": "drug"
+    },
+    {
+      "id": "Cyclobenzaprine",
+      "name": "Cyclobenzaprine",
+      "category": "drug"
+    },
+    {
+      "id": "Misoprostol",
+      "name": "Misoprostol",
+      "category": "drug"
+    },
+    {
+      "id": "Acetylsalicylic acid",
+      "name": "Acetylsalicylic acid",
+      "category": "drug"
+    },
+    {
+      "id": "CCND1",
+      "name": "CCND1",
+      "category": "gene"
+    },
+    {
+      "id": "Auranofin",
+      "name": "Auranofin",
+      "category": "drug"
+    },
+    {
+      "id": "Minocycline",
+      "name": "Minocycline",
+      "category": "drug"
+    },
+    {
+      "id": "Tegaserod",
+      "name": "Tegaserod",
+      "category": "drug"
+    },
+    {
+      "id": "Miconazole",
+      "name": "Miconazole",
+      "category": "drug"
+    },
+    {
+      "id": "Doxepin",
+      "name": "Doxepin",
+      "category": "drug"
+    },
+    {
+      "id": "Desipramine",
+      "name": "Desipramine",
+      "category": "drug"
+    },
+    {
+      "id": "Terazosin",
+      "name": "Terazosin",
+      "category": "drug"
+    },
+    {
+      "id": "Arsenic trioxide",
+      "name": "Arsenic trioxide",
+      "category": "drug"
+    },
+    {
+      "id": "Pergolide",
+      "name": "Pergolide",
+      "category": "drug"
+    },
+    {
+      "id": "Bromocriptine",
+      "name": "Bromocriptine",
+      "category": "drug"
+    },
+    {
+      "id": "Fomepizole",
+      "name": "Fomepizole",
+      "category": "drug"
+    },
+    {
+      "id": "CAT",
+      "name": "CAT",
+      "category": "gene"
+    },
+    {
+      "id": "Ketamine",
+      "name": "Ketamine",
+      "category": "drug"
+    },
+    {
+      "id": "Paclitaxel",
+      "name": "Paclitaxel",
+      "category": "drug"
+    },
+    {
+      "id": "Dexamethasone",
+      "name": "Dexamethasone",
+      "category": "drug"
+    },
+    {
+      "id": "Aripiprazole",
+      "name": "Aripiprazole",
+      "category": "drug"
+    },
+    {
+      "id": "Clomipramine",
+      "name": "Clomipramine",
+      "category": "drug"
+    },
+    {
+      "id": "Docetaxel",
+      "name": "Docetaxel",
+      "category": "drug"
+    },
+    {
+      "id": "Dasatinib",
+      "name": "Dasatinib",
+      "category": "drug"
+    },
+    {
+      "id": "ABL2",
+      "name": "ABL2",
+      "category": "gene"
+    },
+    {
+      "id": "MAPK14",
+      "name": "MAPK14",
+      "category": "gene"
+    },
+    {
+      "id": "Sunitinib",
+      "name": "Sunitinib",
+      "category": "drug"
+    },
+    {
+      "id": "MET",
+      "name": "MET",
+      "category": "gene"
+    },
+    {
+      "id": "Cefazolin",
+      "name": "Cefazolin",
+      "category": "drug"
+    },
+    {
+      "id": "Aluminium",
+      "name": "Aluminium",
+      "category": "drug"
+    },
+    {
+      "id": "Ginkgo biloba",
+      "name": "Ginkgo biloba",
+      "category": "drug"
+    },
+    {
+      "id": "Yohimbine",
+      "name": "Yohimbine",
+      "category": "drug"
+    },
+    {
+      "id": "Clenbuterol",
+      "name": "Clenbuterol",
+      "category": "drug"
+    },
+    {
+      "id": "Amrinone",
+      "name": "Amrinone",
+      "category": "drug"
+    },
+    {
+      "id": "Everolimus",
+      "name": "Everolimus",
+      "category": "drug"
+    },
+    {
+      "id": "Zinc",
+      "name": "Zinc",
+      "category": "drug"
+    },
+    {
+      "id": "TUFM",
+      "name": "TUFM",
+      "category": "gene"
+    },
+    {
+      "id": "MDM2",
+      "name": "MDM2",
+      "category": "gene"
+    },
+    {
+      "id": "S100A8",
+      "name": "S100A8",
+      "category": "gene"
+    },
+    {
+      "id": "S100A9",
+      "name": "S100A9",
+      "category": "gene"
+    },
+    {
+      "id": "TP73",
+      "name": "TP73",
+      "category": "gene"
+    },
+    {
+      "id": "APOL1",
+      "name": "APOL1",
+      "category": "gene"
+    },
+    {
+      "id": "FN1",
+      "name": "FN1",
+      "category": "gene"
+    },
+    {
+      "id": "gamma-Aminobutyric acid",
+      "name": "gamma-Aminobutyric acid",
+      "category": "drug"
+    },
+    {
+      "id": "Vorinostat",
+      "name": "Vorinostat",
+      "category": "drug"
+    },
+    {
+      "id": "HDAC6",
+      "name": "HDAC6",
+      "category": "gene"
+    },
+    {
+      "id": "Cholic Acid",
+      "name": "Cholic Acid",
+      "category": "drug"
+    },
+    {
+      "id": "COX5A",
+      "name": "COX5A",
+      "category": "gene"
+    },
+    {
+      "id": "Fusidic acid",
+      "name": "Fusidic acid",
+      "category": "drug"
+    },
+    {
+      "id": "cat",
+      "name": "cat",
+      "category": "gene"
+    },
+    {
+      "id": "Flavin adenine dinucleotide",
+      "name": "Flavin adenine dinucleotide",
+      "category": "drug"
+    },
+    {
+      "id": "Flavin mononucleotide",
+      "name": "Flavin mononucleotide",
+      "category": "drug"
+    },
+    {
+      "id": "Tromethamine",
+      "name": "Tromethamine",
+      "category": "drug"
+    },
+    {
+      "id": "Urea",
+      "name": "Urea",
+      "category": "drug"
+    },
+    {
+      "id": "CTNNB1",
+      "name": "CTNNB1",
+      "category": "gene"
+    },
+    {
+      "id": "Berberine",
+      "name": "Berberine",
+      "category": "drug"
+    },
+    {
+      "id": "Citric acid",
+      "name": "Citric acid",
+      "category": "drug"
+    },
+    {
+      "id": "HGS",
+      "name": "HGS",
+      "category": "gene"
+    },
+    {
+      "id": "Nilotinib",
+      "name": "Nilotinib",
+      "category": "drug"
+    },
+    {
+      "id": "Pretomanid",
+      "name": "Pretomanid",
+      "category": "drug"
+    },
+    {
+      "id": "Cobimetinib",
+      "name": "Cobimetinib",
+      "category": "drug"
+    },
+    {
+      "id": "MAP2K1",
+      "name": "MAP2K1",
+      "category": "gene"
+    },
+    {
+      "id": "Keyhole limpet hemocyanin",
+      "name": "Keyhole limpet hemocyanin",
+      "category": "drug"
+    },
+    {
+      "id": "Ramucirumab",
+      "name": "Ramucirumab",
+      "category": "drug"
+    },
+    {
+      "id": "Cariprazine",
+      "name": "Cariprazine",
+      "category": "drug"
+    },
+    {
+      "id": "Mianserin",
+      "name": "Mianserin",
+      "category": "drug"
+    },
+    {
+      "id": "Acetylcysteine",
+      "name": "Acetylcysteine",
+      "category": "drug"
+    },
+    {
+      "id": "Pizotifen",
+      "name": "Pizotifen",
+      "category": "drug"
+    },
+    {
+      "id": "Romidepsin",
+      "name": "Romidepsin",
+      "category": "drug"
+    },
+    {
+      "id": "Hyaluronidase (human recombinant)",
+      "name": "Hyaluronidase (human recombinant)",
+      "category": "drug"
+    },
+    {
+      "id": "Asenapine",
+      "name": "Asenapine",
+      "category": "drug"
+    },
+    {
+      "id": "Temsirolimus",
+      "name": "Temsirolimus",
+      "category": "drug"
+    },
+    {
+      "id": "Pazopanib",
+      "name": "Pazopanib",
+      "category": "drug"
+    },
+    {
+      "id": "Midostaurin",
+      "name": "Midostaurin",
+      "category": "drug"
+    },
+    {
+      "id": "Bosutinib",
+      "name": "Bosutinib",
+      "category": "drug"
+    },
+    {
+      "id": "MAP2K2",
+      "name": "MAP2K2",
+      "category": "gene"
+    },
+    {
+      "id": "Axitinib",
+      "name": "Axitinib",
+      "category": "drug"
+    },
+    {
+      "id": "Golimumab",
+      "name": "Golimumab",
+      "category": "drug"
+    },
+    {
+      "id": "Aprotinin",
+      "name": "Aprotinin",
+      "category": "drug"
+    },
+    {
+      "id": "Dimercaprol",
+      "name": "Dimercaprol",
+      "category": "drug"
+    },
+    {
+      "id": "Tinzaparin",
+      "name": "Tinzaparin",
+      "category": "drug"
+    },
+    {
+      "id": "CXCL12",
+      "name": "CXCL12",
+      "category": "gene"
+    },
+    {
+      "id": "Dichloroacetic acid",
+      "name": "Dichloroacetic acid",
+      "category": "drug"
+    },
+    {
+      "id": "PDK1",
+      "name": "PDK1",
+      "category": "gene"
+    },
+    {
+      "id": "Triflusal",
+      "name": "Triflusal",
+      "category": "drug"
+    },
+    {
+      "id": "Crizotinib",
+      "name": "Crizotinib",
+      "category": "drug"
+    },
+    {
+      "id": "Cabozantinib",
+      "name": "Cabozantinib",
+      "category": "drug"
+    },
+    {
+      "id": "Ocriplasmin",
+      "name": "Ocriplasmin",
+      "category": "drug"
+    },
+    {
+      "id": "Regorafenib",
+      "name": "Regorafenib",
+      "category": "drug"
+    },
+    {
+      "id": "Ponatinib",
+      "name": "Ponatinib",
+      "category": "drug"
+    },
+    {
+      "id": "Certolizumab pegol",
+      "name": "Certolizumab pegol",
+      "category": "drug"
+    },
+    {
+      "id": "Pomalidomide",
+      "name": "Pomalidomide",
+      "category": "drug"
+    },
+    {
+      "id": "Trametinib",
+      "name": "Trametinib",
+      "category": "drug"
+    },
+    {
+      "id": "Gemeprost",
+      "name": "Gemeprost",
+      "category": "drug"
+    },
+    {
+      "id": "Metreleptin",
+      "name": "Metreleptin",
+      "category": "drug"
+    },
+    {
+      "id": "LEPR",
+      "name": "LEPR",
+      "category": "gene"
+    },
+    {
+      "id": "Cannabidiol",
+      "name": "Cannabidiol",
+      "category": "drug"
+    },
+    {
+      "id": "Lenvatinib",
+      "name": "Lenvatinib",
+      "category": "drug"
+    },
+    {
+      "id": "Nintedanib",
+      "name": "Nintedanib",
+      "category": "drug"
+    },
+    {
+      "id": "Benzoyl peroxide",
+      "name": "Benzoyl peroxide",
+      "category": "drug"
+    },
+    {
+      "id": "Brexpiprazole",
+      "name": "Brexpiprazole",
+      "category": "drug"
+    },
+    {
+      "id": "Copper",
+      "name": "Copper",
+      "category": "drug"
+    },
+    {
+      "id": "Florbetaben F-18",
+      "name": "Florbetaben F-18",
+      "category": "drug"
+    },
+    {
+      "id": "Florbetapir (18F)",
+      "name": "Florbetapir (18F)",
+      "category": "drug"
+    },
+    {
+      "id": "Flutemetamol (18F)",
+      "name": "Flutemetamol (18F)",
+      "category": "drug"
+    },
+    {
+      "id": "Viloxazine",
+      "name": "Viloxazine",
+      "category": "drug"
+    },
+    {
+      "id": "Levamlodipine",
+      "name": "Levamlodipine",
+      "category": "drug"
+    },
+    {
+      "id": "Methylene blue",
+      "name": "Methylene blue",
+      "category": "drug"
+    },
+    {
+      "id": "Glycerin",
+      "name": "Glycerin",
+      "category": "drug"
+    },
+    {
+      "id": "Foreskin fibroblast (neonatal)",
+      "name": "Foreskin fibroblast (neonatal)",
+      "category": "drug"
+    },
+    {
+      "id": "Foreskin keratinocyte (neonatal)",
+      "name": "Foreskin keratinocyte (neonatal)",
+      "category": "drug"
+    },
+    {
+      "id": "Chromium",
+      "name": "Chromium",
+      "category": "drug"
+    },
+    {
+      "id": "CYB5A",
+      "name": "CYB5A",
+      "category": "gene"
+    },
+    {
+      "id": "Polydatin",
+      "name": "Polydatin",
+      "category": "drug"
+    },
+    {
+      "id": "Dipyrithione",
+      "name": "Dipyrithione",
+      "category": "drug"
+    },
+    {
+      "id": "Artenimol",
+      "name": "Artenimol",
+      "category": "drug"
+    },
+    {
+      "id": "Fruquintinib",
+      "name": "Fruquintinib",
+      "category": "drug"
+    },
+    {
+      "id": "Selumetinib",
+      "name": "Selumetinib",
+      "category": "drug"
+    },
+    {
+      "id": "Encorafenib",
+      "name": "Encorafenib",
+      "category": "drug"
+    },
+    {
+      "id": "Capmatinib",
+      "name": "Capmatinib",
+      "category": "drug"
+    },
+    {
+      "id": "Tivozanib",
+      "name": "Tivozanib",
+      "category": "drug"
+    },
+    {
+      "id": "Esketamine",
+      "name": "Esketamine",
+      "category": "drug"
+    },
+    {
+      "id": "EEF2",
+      "name": "EEF2",
+      "category": "gene"
+    },
+    {
+      "id": "Selinexor",
+      "name": "Selinexor",
+      "category": "drug"
+    },
+    {
+      "id": "XPO1",
+      "name": "XPO1",
+      "category": "gene"
+    },
+    {
+      "id": "Binimetinib",
+      "name": "Binimetinib",
+      "category": "drug"
+    },
+    {
+      "id": "Fostamatinib",
+      "name": "Fostamatinib",
+      "category": "drug"
+    },
+    {
+      "id": "CTSL",
+      "name": "CTSL",
+      "category": "gene"
+    },
+    {
+      "id": "STK38",
+      "name": "STK38",
+      "category": "gene"
+    },
+    {
+      "id": "TBK1",
+      "name": "TBK1",
+      "category": "gene"
+    },
+    {
+      "id": "ULK1",
+      "name": "ULK1",
+      "category": "gene"
+    },
+    {
+      "id": "ULK2",
+      "name": "ULK2",
+      "category": "gene"
+    },
+    {
+      "id": "ULK3",
+      "name": "ULK3",
+      "category": "gene"
+    },
+    {
+      "id": "AURKA",
+      "name": "AURKA",
+      "category": "gene"
+    },
+    {
+      "id": "CHEK1",
+      "name": "CHEK1",
+      "category": "gene"
+    },
+    {
+      "id": "DAPK3",
+      "name": "DAPK3",
+      "category": "gene"
+    },
+    {
+      "id": "EPHB2",
+      "name": "EPHB2",
+      "category": "gene"
+    },
+    {
+      "id": "ERN1",
+      "name": "ERN1",
+      "category": "gene"
+    },
+    {
+      "id": "PIP4K2B",
+      "name": "PIP4K2B",
+      "category": "gene"
+    },
+    {
+      "id": "PIP4K2C",
+      "name": "PIP4K2C",
+      "category": "gene"
+    },
+    {
+      "id": "PLK2",
+      "name": "PLK2",
+      "category": "gene"
+    },
+    {
+      "id": "PRKD1",
+      "name": "PRKD1",
+      "category": "gene"
+    },
+    {
+      "id": "SIK2",
+      "name": "SIK2",
+      "category": "gene"
+    },
+    {
+      "id": "Alpelisib",
+      "name": "Alpelisib",
+      "category": "drug"
+    },
+    {
+      "id": "Erdafitinib",
+      "name": "Erdafitinib",
+      "category": "drug"
+    },
+    {
+      "id": "Capivasertib",
+      "name": "Capivasertib",
+      "category": "drug"
+    },
+    {
+      "id": "AKT2",
+      "name": "AKT2",
+      "category": "gene"
+    },
+    {
+      "id": "AKT3",
+      "name": "AKT3",
+      "category": "gene"
+    },
+    {
+      "id": "Brigatinib",
+      "name": "Brigatinib",
+      "category": "drug"
+    },
+    {
+      "id": "Aducanumab",
+      "name": "Aducanumab",
+      "category": "drug"
+    },
+    {
+      "id": "Copanlisib",
+      "name": "Copanlisib",
+      "category": "drug"
+    },
+    {
+      "id": "Asciminib",
+      "name": "Asciminib",
+      "category": "drug"
+    },
+    {
+      "id": "Moxetumomab pasudotox",
+      "name": "Moxetumomab pasudotox",
+      "category": "drug"
+    },
+    {
+      "id": "Bufexamac",
+      "name": "Bufexamac",
+      "category": "drug"
+    },
+    {
+      "id": "Mifamurtide",
+      "name": "Mifamurtide",
+      "category": "drug"
+    },
+    {
+      "id": "NOD2",
+      "name": "NOD2",
+      "category": "gene"
+    },
+    {
+      "id": "Glycyrrhizic acid",
+      "name": "Glycyrrhizic acid",
+      "category": "drug"
+    },
+    {
+      "id": "Estradiol acetate",
+      "name": "Estradiol acetate",
+      "category": "drug"
+    },
+    {
+      "id": "Estradiol benzoate",
+      "name": "Estradiol benzoate",
+      "category": "drug"
+    },
+    {
+      "id": "Estradiol cypionate",
+      "name": "Estradiol cypionate",
+      "category": "drug"
+    },
+    {
+      "id": "Estradiol dienanthate",
+      "name": "Estradiol dienanthate",
+      "category": "drug"
+    },
+    {
+      "id": "Estradiol valerate",
+      "name": "Estradiol valerate",
+      "category": "drug"
+    },
+    {
+      "id": "Choline salicylate",
+      "name": "Choline salicylate",
+      "category": "drug"
+    },
+    {
+      "id": "alpha-Arbutin",
+      "name": "alpha-Arbutin",
+      "category": "drug"
+    },
+    {
+      "id": "Zinc acetate",
+      "name": "Zinc acetate",
+      "category": "drug"
+    },
+    {
+      "id": "Aluminium phosphate",
+      "name": "Aluminium phosphate",
+      "category": "drug"
+    },
+    {
+      "id": "Aluminum acetate",
+      "name": "Aluminum acetate",
+      "category": "drug"
+    },
+    {
+      "id": "Chromic nitrate",
+      "name": "Chromic nitrate",
+      "category": "drug"
+    },
+    {
+      "id": "Chromium gluconate",
+      "name": "Chromium gluconate",
+      "category": "drug"
+    },
+    {
+      "id": "Chromium nicotinate",
+      "name": "Chromium nicotinate",
+      "category": "drug"
+    },
+    {
+      "id": "Chromous sulfate",
+      "name": "Chromous sulfate",
+      "category": "drug"
+    },
+    {
+      "id": "Zinc chloride",
+      "name": "Zinc chloride",
+      "category": "drug"
+    },
+    {
+      "id": "Zinc sulfate, unspecified form",
+      "name": "Zinc sulfate, unspecified form",
+      "category": "drug"
+    },
+    {
+      "id": "Lecanemab",
+      "name": "Lecanemab",
+      "category": "drug"
+    },
+    {
+      "id": "Dexamethasone acetate",
+      "name": "Dexamethasone acetate",
+      "category": "drug"
+    },
+    {
+      "id": "Hyaluronidase",
+      "name": "Hyaluronidase",
+      "category": "drug"
+    },
+    {
+      "id": "Ripretinib",
+      "name": "Ripretinib",
+      "category": "drug"
+    },
+    {
+      "id": "Flortaucipir F-18",
+      "name": "Flortaucipir F-18",
+      "category": "drug"
+    },
+    {
+      "id": "Umbralisib",
+      "name": "Umbralisib",
+      "category": "drug"
+    },
+    {
+      "id": "Omidenepag isopropyl",
+      "name": "Omidenepag isopropyl",
+      "category": "drug"
+    },
+    {
+      "id": "Tepotinib",
+      "name": "Tepotinib",
+      "category": "drug"
+    },
+    {
+      "id": "Pralsetinib",
+      "name": "Pralsetinib",
+      "category": "drug"
+    },
+    {
+      "id": "Efanesoctocog alfa",
+      "name": "Efanesoctocog alfa",
+      "category": "drug"
+    },
+    {
+      "id": "Amivantamab",
+      "name": "Amivantamab",
+      "category": "drug"
+    }
+  ],
+  "links": [
+    {
+      "source": "Etanercept",
+      "target": "TNF",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Alteplase",
+      "target": "PLG",
+      "action": "activator"
+    },
+    {
+      "source": "Urokinase",
+      "target": "PLG",
+      "action": "activator"
+    },
+    {
+      "source": "Reteplase",
+      "target": "PLG",
+      "action": "activator"
+    },
+    {
+      "source": "Anistreplase",
+      "target": "PLG",
+      "action": "activator"
+    },
+    {
+      "source": "Tenecteplase",
+      "target": "PLG",
+      "action": "activator"
+    },
+    {
+      "source": "Palifermin",
+      "target": "HSPG2",
+      "action": "ligand"
+    },
+    {
+      "source": "Adalimumab",
+      "target": "TNF",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Infliximab",
+      "target": "TNF",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Hyaluronidase (ovine)",
+      "target": "TGFB1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Streptokinase",
+      "target": "PLG",
+      "action": "activator"
+    },
+    {
+      "source": "Pyruvic acid",
+      "target": "PKM",
+      "action": null
+    },
+    {
+      "source": "Choline",
+      "target": "PLD2",
+      "action": "product of"
+    },
+    {
+      "source": "Choline",
+      "target": "PLD1",
+      "action": "product of"
+    },
+    {
+      "source": "Glycine",
+      "target": "GPR18",
+      "action": "substrate"
+    },
+    {
+      "source": "Baclofen",
+      "target": "GABBR2",
+      "action": "agonist"
+    },
+    {
+      "source": "Caffeine",
+      "target": "PRKDC",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Caffeine",
+      "target": "PIK3CA",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Caffeine",
+      "target": "PIK3CB",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Caffeine",
+      "target": "ITPR1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Reserpine",
+      "target": "BIRC5",
+      "action": null
+    },
+    {
+      "source": "Aminosalicylic acid",
+      "target": "CHUK",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Mesalazine",
+      "target": "CHUK",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Mesalazine",
+      "target": "IKBKB",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Mesalazine",
+      "target": "NOS2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Methysergide",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Cabergoline",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Acarbose",
+      "target": "GAA",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Tranexamic acid",
+      "target": "PLG",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Zolmitriptan",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Dihydroergotamine",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Pimecrolimus",
+      "target": "MTOR",
+      "action": "potentiator"
+    },
+    {
+      "source": "Pyrazinamide",
+      "target": "fas",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Methylergometrine",
+      "target": "HTR2B",
+      "action": null
+    },
+    {
+      "source": "Sapropterin",
+      "target": "NOS3",
+      "action": "cofactor"
+    },
+    {
+      "source": "Clozapine",
+      "target": "GABBR2",
+      "action": "positive modulator"
+    },
+    {
+      "source": "Treprostinil",
+      "target": "PTGER2",
+      "action": "agonist"
+    },
+    {
+      "source": "Amlodipine",
+      "target": "SMPD1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Sorafenib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Cyproheptadine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Nitric Oxide",
+      "target": "NOS3",
+      "action": "product of"
+    },
+    {
+      "source": "Lansoprazole",
+      "target": "MAPT",
+      "action": null
+    },
+    {
+      "source": "Chlorpromazine",
+      "target": "SMPD1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Miglitol",
+      "target": "GAA",
+      "action": "antagonist"
+    },
+    {
+      "source": "Triflupromazine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Aminocaproic acid",
+      "target": "PLG",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Amoxapine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Fenfluramine",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Lisuride",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Chloroquine",
+      "target": "TNF",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Rifabutin",
+      "target": "HSP90AA1",
+      "action": "other/unknown"
+    },
+    {
+      "source": "Imatinib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Astemizole",
+      "target": "MAPT",
+      "action": null
+    },
+    {
+      "source": "Epinephrine",
+      "target": "TNF",
+      "action": "antagonist"
+    },
+    {
+      "source": "Ergotamine",
+      "target": "HTR2B",
+      "action": null
+    },
+    {
+      "source": "Apomorphine",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Paroxetine",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Nedocromil",
+      "target": "HSP90AA1",
+      "action": null
+    },
+    {
+      "source": "Deferoxamine",
+      "target": "APP",
+      "action": null
+    },
+    {
+      "source": "Tretinoin",
+      "target": "PDK4",
+      "action": "upregulator"
+    },
+    {
+      "source": "Alprostadil",
+      "target": "PTGER2",
+      "action": "agonist"
+    },
+    {
+      "source": "Estradiol",
+      "target": "BECN1",
+      "action": "binder"
+    },
+    {
+      "source": "Sulfasalazine",
+      "target": "IKBKB",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Sulfasalazine",
+      "target": "CHUK",
+      "action": null
+    },
+    {
+      "source": "Minaprine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Donepezil",
+      "target": "NOS1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Pseudoephedrine",
+      "target": "TNF",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Pseudoephedrine",
+      "target": "IL2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Sirolimus",
+      "target": "MTOR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Dinoprostone",
+      "target": "PTGER2",
+      "action": "agonist"
+    },
+    {
+      "source": "Cyclobenzaprine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Misoprostol",
+      "target": "PTGER2",
+      "action": "agonist"
+    },
+    {
+      "source": "Acetylsalicylic acid",
+      "target": "IKBKB",
+      "action": null
+    },
+    {
+      "source": "Acetylsalicylic acid",
+      "target": "CCND1",
+      "action": "downregulator"
+    },
+    {
+      "source": "Auranofin",
+      "target": "IKBKB",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Minocycline",
+      "target": "NOS2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Tegaserod",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Miconazole",
+      "target": "NOS3",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Miconazole",
+      "target": "NOS2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Doxepin",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Desipramine",
+      "target": "SMPD1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Terazosin",
+      "target": "TGFB1",
+      "action": "inducer"
+    },
+    {
+      "source": "Arsenic trioxide",
+      "target": "IKBKB",
+      "action": "inducer"
+    },
+    {
+      "source": "Arsenic trioxide",
+      "target": "CCND1",
+      "action": "antagonist"
+    },
+    {
+      "source": "Pergolide",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Bromocriptine",
+      "target": "HTR2B",
+      "action": "agonist"
+    },
+    {
+      "source": "Fomepizole",
+      "target": "CAT",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Ketamine",
+      "target": "NOS1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Paclitaxel",
+      "target": "MAPT",
+      "action": null
+    },
+    {
+      "source": "Dexamethasone",
+      "target": "NOS2",
+      "action": "negative modulator"
+    },
+    {
+      "source": "Aripiprazole",
+      "target": "HTR2B",
+      "action": "inverse agonist"
+    },
+    {
+      "source": "Clomipramine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Docetaxel",
+      "target": "MAPT",
+      "action": null
+    },
+    {
+      "source": "Dasatinib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Dasatinib",
+      "target": "ABL2",
+      "action": "multitarget"
+    },
+    {
+      "source": "Dasatinib",
+      "target": "MAPK14",
+      "action": "binder"
+    },
+    {
+      "source": "Sunitinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Sunitinib",
+      "target": "MET",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Cefazolin",
+      "target": "IL2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Aluminium",
+      "target": "APP",
+      "action": null
+    },
+    {
+      "source": "Ginkgo biloba",
+      "target": "NOS2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Yohimbine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Clenbuterol",
+      "target": "TNF",
+      "action": "other/unknown"
+    },
+    {
+      "source": "Amrinone",
+      "target": "TNF",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Everolimus",
+      "target": "MTOR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Zinc",
+      "target": "TUFM",
+      "action": null
+    },
+    {
+      "source": "Zinc",
+      "target": "MDM2",
+      "action": null
+    },
+    {
+      "source": "Zinc",
+      "target": "S100A8",
+      "action": null
+    },
+    {
+      "source": "Zinc",
+      "target": "S100A9",
+      "action": null
+    },
+    {
+      "source": "Zinc",
+      "target": "TP73",
+      "action": "cofactor"
+    },
+    {
+      "source": "Zinc",
+      "target": "APOL1",
+      "action": null
+    },
+    {
+      "source": "Zinc",
+      "target": "FN1",
+      "action": null
+    },
+    {
+      "source": "Zinc",
+      "target": "APP",
+      "action": "cofactor"
+    },
+    {
+      "source": "gamma-Aminobutyric acid",
+      "target": "GABBR2",
+      "action": null
+    },
+    {
+      "source": "Vorinostat",
+      "target": "HDAC6",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Cholic Acid",
+      "target": "COX5A",
+      "action": null
+    },
+    {
+      "source": "Fusidic acid",
+      "target": "cat",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Flavin adenine dinucleotide",
+      "target": "NOS1",
+      "action": null
+    },
+    {
+      "source": "Flavin mononucleotide",
+      "target": "NOS1",
+      "action": null
+    },
+    {
+      "source": "Tromethamine",
+      "target": "APP",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Urea",
+      "target": "CTNNB1",
+      "action": null
+    },
+    {
+      "source": "Berberine",
+      "target": "BIRC5",
+      "action": null
+    },
+    {
+      "source": "Citric acid",
+      "target": "HGS",
+      "action": null
+    },
+    {
+      "source": "Nilotinib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Pretomanid",
+      "target": "fas",
+      "action": "other/unknown"
+    },
+    {
+      "source": "Cobimetinib",
+      "target": "MAP2K1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Keyhole limpet hemocyanin",
+      "target": "IL2",
+      "action": null
+    },
+    {
+      "source": "Ramucirumab",
+      "target": "KDR",
+      "action": "antagonist"
+    },
+    {
+      "source": "Cariprazine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Mianserin",
+      "target": "HTR2B",
+      "action": "binder"
+    },
+    {
+      "source": "Acetylcysteine",
+      "target": "IKBKB",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Acetylcysteine",
+      "target": "CHUK",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Pizotifen",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Romidepsin",
+      "target": "HDAC6",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Hyaluronidase (human recombinant)",
+      "target": "TGFB1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Asenapine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Temsirolimus",
+      "target": "MTOR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Pazopanib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Midostaurin",
+      "target": "KDR",
+      "action": "antagonist"
+    },
+    {
+      "source": "Bosutinib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Bosutinib",
+      "target": "MAP2K1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Bosutinib",
+      "target": "MAP2K2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Axitinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Golimumab",
+      "target": "TNF",
+      "action": "antibody"
+    },
+    {
+      "source": "Aprotinin",
+      "target": "PLG",
+      "action": null
+    },
+    {
+      "source": "Dimercaprol",
+      "target": "APP",
+      "action": null
+    },
+    {
+      "source": "Tinzaparin",
+      "target": "CXCL12",
+      "action": "binder"
+    },
+    {
+      "source": "Dichloroacetic acid",
+      "target": "PDK1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Triflusal",
+      "target": "NOS2",
+      "action": "agonist"
+    },
+    {
+      "source": "Crizotinib",
+      "target": "MET",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Cabozantinib",
+      "target": "MET",
+      "action": "antagonist"
+    },
+    {
+      "source": "Cabozantinib",
+      "target": "KDR",
+      "action": "antagonist"
+    },
+    {
+      "source": "Ocriplasmin",
+      "target": "FN1",
+      "action": "cleavage"
+    },
+    {
+      "source": "Regorafenib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Regorafenib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Ponatinib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Ponatinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Certolizumab pegol",
+      "target": "TNF",
+      "action": "neutralizer"
+    },
+    {
+      "source": "Pomalidomide",
+      "target": "TNF",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Trametinib",
+      "target": "MAP2K1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Trametinib",
+      "target": "MAP2K2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Gemeprost",
+      "target": "PTGER2",
+      "action": "agonist"
+    },
+    {
+      "source": "Metreleptin",
+      "target": "LEPR",
+      "action": "agonist"
+    },
+    {
+      "source": "Cannabidiol",
+      "target": "GPR18",
+      "action": null
+    },
+    {
+      "source": "Cannabidiol",
+      "target": "CAT",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Lenvatinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Nintedanib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Benzoyl peroxide",
+      "target": "CAT",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Brexpiprazole",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Copper",
+      "target": "APP",
+      "action": "binder"
+    },
+    {
+      "source": "Copper",
+      "target": "S100A8",
+      "action": null
+    },
+    {
+      "source": "Copper",
+      "target": "PKM",
+      "action": null
+    },
+    {
+      "source": "Copper",
+      "target": "HSP90AA1",
+      "action": null
+    },
+    {
+      "source": "Copper",
+      "target": "PLG",
+      "action": null
+    },
+    {
+      "source": "Florbetaben F-18",
+      "target": "APP",
+      "action": "binder"
+    },
+    {
+      "source": "Florbetapir (18F)",
+      "target": "APP",
+      "action": "binder"
+    },
+    {
+      "source": "Flutemetamol (18F)",
+      "target": "APP",
+      "action": "binder"
+    },
+    {
+      "source": "Viloxazine",
+      "target": "HTR2B",
+      "action": "antagonist"
+    },
+    {
+      "source": "Levamlodipine",
+      "target": "NOS3",
+      "action": "agonist"
+    },
+    {
+      "source": "Levamlodipine",
+      "target": "NOS2",
+      "action": "agonist"
+    },
+    {
+      "source": "Methylene blue",
+      "target": "NOS1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Glycerin",
+      "target": "ITPR1",
+      "action": null
+    },
+    {
+      "source": "Foreskin fibroblast (neonatal)",
+      "target": "TGFB1",
+      "action": "agonist"
+    },
+    {
+      "source": "Foreskin fibroblast (neonatal)",
+      "target": "TNF",
+      "action": "agonist"
+    },
+    {
+      "source": "Foreskin keratinocyte (neonatal)",
+      "target": "TGFB1",
+      "action": "agonist"
+    },
+    {
+      "source": "Foreskin keratinocyte (neonatal)",
+      "target": "TNF",
+      "action": "agonist"
+    },
+    {
+      "source": "Chromium",
+      "target": "CYB5A",
+      "action": "substrate"
+    },
+    {
+      "source": "Polydatin",
+      "target": "PKM",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Dipyrithione",
+      "target": "NOS2",
+      "action": "antagonist"
+    },
+    {
+      "source": "Artenimol",
+      "target": "PKM",
+      "action": "ligand"
+    },
+    {
+      "source": "Fruquintinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Selumetinib",
+      "target": "MAP2K1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Selumetinib",
+      "target": "MAP2K2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Encorafenib",
+      "target": "CCND1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Capmatinib",
+      "target": "MET",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Tivozanib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Tivozanib",
+      "target": "MET",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Esketamine",
+      "target": "EEF2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Selinexor",
+      "target": "XPO1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Binimetinib",
+      "target": "MAP2K2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Binimetinib",
+      "target": "MAP2K1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "CTSL",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "MET",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "STK38",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "TBK1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "ULK1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "ULK2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "ULK3",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "ABL2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "AURKA",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "CHEK1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "DAPK3",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "EPHB2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "ERN1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "MTOR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "IKBKB",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "MAP2K2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "MAPK14",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "PIP4K2B",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "PIP4K2C",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "PLK2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "PRKD1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Fostamatinib",
+      "target": "SIK2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Alpelisib",
+      "target": "PIK3CA",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Erdafitinib",
+      "target": "KDR",
+      "action": "substrate"
+    },
+    {
+      "source": "Capivasertib",
+      "target": "AKT2",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Capivasertib",
+      "target": "AKT3",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Brigatinib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Brigatinib",
+      "target": "MET",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Aducanumab",
+      "target": "APP",
+      "action": "antagonist"
+    },
+    {
+      "source": "Copanlisib",
+      "target": "PIK3CA",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Copanlisib",
+      "target": "PIK3CB",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Asciminib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Moxetumomab pasudotox",
+      "target": "EEF2",
+      "action": "inactivator"
+    },
+    {
+      "source": "Bufexamac",
+      "target": "HDAC6",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Mifamurtide",
+      "target": "NOD2",
+      "action": "ligand"
+    },
+    {
+      "source": "Glycyrrhizic acid",
+      "target": "TNF",
+      "action": "antagonist"
+    },
+    {
+      "source": "Estradiol acetate",
+      "target": "BECN1",
+      "action": null
+    },
+    {
+      "source": "Estradiol benzoate",
+      "target": "BECN1",
+      "action": null
+    },
+    {
+      "source": "Estradiol cypionate",
+      "target": "BECN1",
+      "action": null
+    },
+    {
+      "source": "Estradiol dienanthate",
+      "target": "BECN1",
+      "action": null
+    },
+    {
+      "source": "Estradiol valerate",
+      "target": "BECN1",
+      "action": null
+    },
+    {
+      "source": "Choline salicylate",
+      "target": "PLD2",
+      "action": "product of"
+    },
+    {
+      "source": "Choline salicylate",
+      "target": "PLD1",
+      "action": "product of"
+    },
+    {
+      "source": "alpha-Arbutin",
+      "target": "GAA",
+      "action": "substrate"
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "TUFM",
+      "action": null
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "MDM2",
+      "action": null
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "S100A8",
+      "action": null
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "S100A9",
+      "action": null
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "TP73",
+      "action": null
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "APOL1",
+      "action": null
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "FN1",
+      "action": null
+    },
+    {
+      "source": "Zinc acetate",
+      "target": "APP",
+      "action": null
+    },
+    {
+      "source": "Aluminium phosphate",
+      "target": "APP",
+      "action": null
+    },
+    {
+      "source": "Aluminum acetate",
+      "target": "APP",
+      "action": null
+    },
+    {
+      "source": "Chromic nitrate",
+      "target": "CYB5A",
+      "action": null
+    },
+    {
+      "source": "Chromium gluconate",
+      "target": "CYB5A",
+      "action": null
+    },
+    {
+      "source": "Chromium nicotinate",
+      "target": "CYB5A",
+      "action": null
+    },
+    {
+      "source": "Chromous sulfate",
+      "target": "CYB5A",
+      "action": null
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "TUFM",
+      "action": "cofactor"
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "MDM2",
+      "action": "binder"
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "S100A8",
+      "action": "regulator"
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "S100A9",
+      "action": "regulator"
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "TP73",
+      "action": "chaperone"
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "APOL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "FN1",
+      "action": "modulator"
+    },
+    {
+      "source": "Zinc chloride",
+      "target": "APP",
+      "action": "ligand"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "TUFM",
+      "action": "cofactor"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "MDM2",
+      "action": "binder"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "S100A8",
+      "action": "regulator"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "S100A9",
+      "action": "regulator"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "TP73",
+      "action": "chaperone"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "APOL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "FN1",
+      "action": "modulator"
+    },
+    {
+      "source": "Zinc sulfate, unspecified form",
+      "target": "APP",
+      "action": "ligand"
+    },
+    {
+      "source": "Lecanemab",
+      "target": "APP",
+      "action": "binder"
+    },
+    {
+      "source": "Dexamethasone acetate",
+      "target": "NOS2",
+      "action": "negative modulator"
+    },
+    {
+      "source": "Hyaluronidase",
+      "target": "TGFB1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Ripretinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Flortaucipir F-18",
+      "target": "MAPT",
+      "action": "binder"
+    },
+    {
+      "source": "Umbralisib",
+      "target": "ABL1",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Omidenepag isopropyl",
+      "target": "PTGER2",
+      "action": "agonist"
+    },
+    {
+      "source": "Tepotinib",
+      "target": "MET",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Pralsetinib",
+      "target": "KDR",
+      "action": "inhibitor"
+    },
+    {
+      "source": "Efanesoctocog alfa",
+      "target": "HSPG2",
+      "action": "binder"
+    },
+    {
+      "source": "Amivantamab",
+      "target": "MET",
+      "action": "antagonist"
+    }
+  ],
+  "categories": [
+    {
+      "name": "drug"
+    },
+    {
+      "name": "gene"
+    }
+  ]
+}

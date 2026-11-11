@@ -82,6 +82,7 @@ import Immuinhibitor from '@/views/analysis/immume/immuinhibitor.vue'
 // import Immunescore from '@/views/analysis/immume/immunescore.vue'
 import Immustimulator from '@/views/analysis/immume/immustimulator.vue'
 import Receptor from '@/views/analysis/immume/receptor.vue'
+import ImmuneLandscape from '@/views/analysis/immume/ImmuneLandscape.vue'
 import ImmumeHome from '@/views/analysis/immume/immume.vue' // 若有总览页
 
 import DrugIndex  from '@/views/analysis/drug/drug.vue'
@@ -95,7 +96,7 @@ export default {
     // basic
     Cnv, DiffR, GSEA, Methy, Mut, Surv,
     // immune
-    Checkpoint, Chemokine, Immuinhibitor, Immustimulator, Receptor, ImmumeHome,
+    Checkpoint, Chemokine, Immuinhibitor, Immustimulator, Receptor, ImmuneLandscape, ImmumeHome,
     //drug
     DrugIndex, CrossCellCO
   },
@@ -127,7 +128,8 @@ export default {
             { key: "immuinhibitor",label: "Immu Inhibitor",to: { name: "immune", query: { focus: "immuinhibitor" } } },
             // { key: "immunescore",  label: "Immune Score",  to: { name: "immune", query: { focus: "immunescore" } } },
             { key: "immustimulator",label: "Immune Stim",  to: { name: "immune", query: { focus: "immustimulator" } } },
-            { key: "receptor",     label: "Receptor",      to: { name: "immune", query: { focus: "receptor" } } }
+            { key: "receptor",     label: "Receptor",      to: { name: "immune", query: { focus: "receptor" } } },
+            { key: "immune-landscape", label: "Pan-cancer Immnue Landscape", to: { name: "immune", query: { focus: "immune-landscape" } } }
           ]
         },
         {
@@ -188,6 +190,7 @@ export default {
         // case 'immunescore': return 'Immunescore';
         case 'immustimulator': return 'Immustimulator';
         case 'receptor': return 'Receptor';
+        case 'immune-landscape': return 'ImmuneLandscape';
         default: return 'ImmumeHome'; // 如果没有匹配则显示 immune 总览（若无可改为 Checkpoint）
       }
     },
@@ -374,7 +377,12 @@ export default {
 }
 .child-item:hover { background: rgba(79,141,210,0.04); transform: translateX(6px); }
 .child-dot { color:#2f78c1; font-weight:700; margin-right:6px; flex:0 0 14px; text-align:center; }
-.child-label { font-weight:600; }
+.child-label {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+  text-align: left;
+}
 
 /* active child */
 .child-item.active {

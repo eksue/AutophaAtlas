@@ -22,7 +22,7 @@
               <span class="sec-title">Core Gene Overview</span>
             </div>
             <div class="head-right">
-              <span class="sec-count">5</span>
+              <span class="sec-count">7</span>
               <span class="caret" :class="{ open: openSections.includes('overview') }">▾</span>
             </div>
           </button>
@@ -67,6 +67,14 @@
             >
               <span class="child-dot" aria-hidden="true">•</span>
               <span class="child-label">Special Gene Mutation</span>
+            </button>
+            <button
+              class="child-item"
+              @click="scrollToAnchor('hcc-paired-expression-pathways')"
+              :class="{ active: activeAnchor === 'hcc-paired-expression-pathways' }"
+            >
+              <span class="child-dot" aria-hidden="true">•</span>
+              <span class="child-label">HCC Expression &amp; Pathways</span>
             </button>
           </div>
         </div>
@@ -285,6 +293,7 @@ export default {
         "pancancer-heatmap": "overview",
         "cnv-frequency": "overview",
         "special-gene-mutation": "overview",
+        "hcc-paired-expression-pathways": "overview",
         // Clustering锚点
         "clustering-analysis": "clustering",
         "icl-analysis": "clustering",

@@ -116,7 +116,7 @@
       />
     </section>
 
-
+    <AutophagyDrugResults />
 
   </div>
 </template>
@@ -128,6 +128,7 @@ import DrugGeneNetwork from "./DrugGeneNetwork.vue";
 import DrugBasicInfo from "./DrugBasicInfo.vue"
 import DrugNetwork from "./DrugNetwork.vue";
 import GeneSelect from "../GeneSelect.vue";
+import AutophagyDrugResults from "./AutophagyDrugResults.vue";
 
 
 export default {
@@ -139,6 +140,7 @@ export default {
     DrugGeneInteractions,
     DrugGeneNetwork,
     DrugBasicInfo,
+    AutophagyDrugResults,
   },
   data() {
     return {

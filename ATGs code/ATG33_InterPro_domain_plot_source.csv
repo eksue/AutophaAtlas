@@ -1,0 +1,64 @@
+﻿Gene,Subgroup,UniProt,ProteinLength_aa,InterPro,InterProName,InterProType,StartAA,EndAA,DiscontinuousStatus,Source,AccessDate
+ULK1,ULK kinases,O75385,1050,IPR000719,Protein kinase domain,domain,16,278,CONTINUOUS,InterPro API,2026-10-26
+ULK1,ULK kinases,O75385,1050,IPR022708,"Serine/threonine-protein kinase Atg1-like, tMIT domain",domain,876,960,CONTINUOUS,InterPro API,2026-10-26
+ULK1,ULK kinases,O75385,1050,IPR048941,"ATG1-like, MIT domain 2",domain,972,1044,CONTINUOUS,InterPro API,2026-10-26
+ULK2,ULK kinases,Q8IYT8,1036,IPR000719,Protein kinase domain,domain,9,271,CONTINUOUS,InterPro API,2026-10-26
+ULK2,ULK kinases,Q8IYT8,1036,IPR022708,"Serine/threonine-protein kinase Atg1-like, tMIT domain",domain,863,945,CONTINUOUS,InterPro API,2026-10-26
+ULK2,ULK kinases,Q8IYT8,1036,IPR048941,"ATG1-like, MIT domain 2",domain,956,1029,CONTINUOUS,InterPro API,2026-10-26
+ATG2A,ATG2,Q2TAZ0,1938,IPR026849,Autophagy-related protein 2,family,8,1932,CONTINUOUS,InterPro API,2026-10-26
+ATG2B,ATG2,Q96BY7,2078,IPR026849,Autophagy-related protein 2,family,5,2074,CONTINUOUS,InterPro API,2026-10-26
+ATG3,Singleton in set,Q9NT62,314,IPR007135,Ubiquitin-like-conjugating enzyme Atg3/Atg10,family,38,308,CONTINUOUS,InterPro API,2026-10-26
+ATG4A,ATG4 proteases,Q8WYN0,398,IPR046792,"Peptidase C54, catalytic domain",domain,43,335,CONTINUOUS,InterPro API,2026-10-26
+ATG4B,ATG4 proteases,Q9Y4P1,393,IPR046792,"Peptidase C54, catalytic domain",domain,40,335,CONTINUOUS,InterPro API,2026-10-26
+ATG4C,ATG4 proteases,Q96DT6,458,IPR046792,"Peptidase C54, catalytic domain",domain,77,398,CONTINUOUS,InterPro API,2026-10-26
+ATG4D,ATG4 proteases,Q86TL0,474,IPR046792,"Peptidase C54, catalytic domain",domain,110,410,CONTINUOUS,InterPro API,2026-10-26
+ATG5,Singleton in set,Q9H1Y0,275,IPR048318,"Autophagy protein ATG5, UblB domain",domain,184,269,CONTINUOUS,InterPro API,2026-10-26
+ATG5,Singleton in set,Q9H1Y0,275,IPR048939,"Autophagy protein ATG5, UblA domain",domain,11,104,CONTINUOUS,InterPro API,2026-10-26
+ATG5,Singleton in set,Q9H1Y0,275,IPR048940,"Autophagy protein ATG5, alpha-helical bundle region",domain,119,174,CONTINUOUS,InterPro API,2026-10-26
+BECN1,Singleton in set,Q14457,450,IPR029318,"Beclin-1, BH3 domain",domain,105,129,CONTINUOUS,InterPro API,2026-10-26
+BECN1,Singleton in set,Q14457,450,IPR040455,"Atg6, BARA domain",domain,264,445,CONTINUOUS,InterPro API,2026-10-26
+BECN1,Singleton in set,Q14457,450,IPR041691,"Atg6/beclin, coiled-coil domain",domain,135,261,CONTINUOUS,InterPro API,2026-10-26
+ATG7,Singleton in set,O95352,703,IPR000594,THIF-type NAD/FAD binding fold,domain,338,600,CONTINUOUS,InterPro API,2026-10-26
+ATG7,Singleton in set,O95352,703,IPR032197,"Ubiquitin-like modifier-activating enzyme Atg7, N-terminal",domain,13,323,CONTINUOUS,InterPro API,2026-10-26
+GABARAP,ATG8-like,O95166,117,IPR004241,Autophagy protein Atg8 ubiquitin-like,family,2,116,CONTINUOUS,InterPro API,2026-10-26
+GABARAPL1,ATG8-like,Q9H0R8,117,IPR004241,Autophagy protein Atg8 ubiquitin-like,family,2,116,CONTINUOUS,InterPro API,2026-10-26
+GABARAPL2,ATG8-like,P60520,117,IPR004241,Autophagy protein Atg8 ubiquitin-like,family,2,116,CONTINUOUS,InterPro API,2026-10-26
+MAP1LC3A,ATG8-like,Q9H492,121,IPR004241,Autophagy protein Atg8 ubiquitin-like,family,5,120,CONTINUOUS,InterPro API,2026-10-26
+MAP1LC3B,ATG8-like,Q9GZQ8,125,IPR004241,Autophagy protein Atg8 ubiquitin-like,family,4,121,CONTINUOUS,InterPro API,2026-10-26
+MAP1LC3B2,ATG8-like,A6NCE7,125,IPR004241,Autophagy protein Atg8 ubiquitin-like,family,4,121,CONTINUOUS,InterPro API,2026-10-26
+MAP1LC3C,ATG8-like,Q9BXW4,147,IPR004241,Autophagy protein Atg8 ubiquitin-like,family,11,126,CONTINUOUS,InterPro API,2026-10-26
+MAP1LC3C,ATG8-like,Q9BXW4,147,IPR027731,Microtubule-associated protein 1A/1B light chain 3C,family,13,125,CONTINUOUS,InterPro API,2026-10-26
+ATG9A,ATG9,Q7Z3C6,839,IPR007241,Autophagy-related protein 9,family,4,787,CONTINUOUS,InterPro API,2026-10-26
+ATG9B,ATG9,Q674R7,924,IPR007241,Autophagy-related protein 9,family,134,793,CONTINUOUS,InterPro API,2026-10-26
+ATG10,Singleton in set,Q9H0Y0,220,IPR007135,Ubiquitin-like-conjugating enzyme Atg3/Atg10,family,12,206,CONTINUOUS,InterPro API,2026-10-26
+ATG12,Singleton in set,O94817,140,IPR007242,Ubiquitin-like protein Atg12,family,37,140,CONTINUOUS,InterPro API,2026-10-26
+ATG13,Singleton in set,O75143,517,IPR018731,"Autophagy-related protein 13, N-terminal",domain,89,195,CONTINUOUS,InterPro API,2026-10-26
+ATG14,Singleton in set,Q6ZNE5,492,IPR018791,UV radiation resistance protein/autophagy-related protein 14,family,43,336,CONTINUOUS,InterPro API,2026-10-26
+ATG16L1,ATG16L,Q676U5,607,IPR001680,WD40 repeat,repeat,311,351,CONTINUOUS,InterPro API,2026-10-26
+ATG16L1,ATG16L,Q676U5,607,IPR001680,WD40 repeat,repeat,355,516,CONTINUOUS,InterPro API,2026-10-26
+ATG16L1,ATG16L,Q676U5,607,IPR001680,WD40 repeat,repeat,519,607,CONTINUOUS,InterPro API,2026-10-26
+ATG16L1,ATG16L,Q676U5,607,IPR013923,Autophagy-related protein 16 domain,domain,16,206,CONTINUOUS,InterPro API,2026-10-26
+ATG16L1,ATG16L,Q676U5,607,IPR020472,"PAC1/LIS1-like, WD-40 repeat",repeat,337,351,CONTINUOUS,InterPro API,2026-10-26
+ATG16L1,ATG16L,Q676U5,607,IPR020472,"PAC1/LIS1-like, WD-40 repeat",repeat,423,437,CONTINUOUS,InterPro API,2026-10-26
+ATG16L1,ATG16L,Q676U5,607,IPR020472,"PAC1/LIS1-like, WD-40 repeat",repeat,462,476,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR001680,WD40 repeat,repeat,325,365,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR001680,WD40 repeat,repeat,369,489,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR001680,WD40 repeat,repeat,492,530,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR001680,WD40 repeat,repeat,535,619,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR013923,Autophagy-related protein 16 domain,domain,17,207,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR020472,"PAC1/LIS1-like, WD-40 repeat",repeat,351,365,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR020472,"PAC1/LIS1-like, WD-40 repeat",repeat,437,451,CONTINUOUS,InterPro API,2026-10-26
+ATG16L2,ATG16L,Q8NAA4,619,IPR020472,"PAC1/LIS1-like, WD-40 repeat",repeat,476,490,CONTINUOUS,InterPro API,2026-10-26
+RB1CC1,Singleton in set,Q8TDY2,1594,IPR019460,"Autophagy-related protein 11, C-terminal",domain,1477,1587,CONTINUOUS,InterPro API,2026-10-26
+WIPI1,WIPI,Q5MNZ9,446,IPR001680,WD40 repeat,repeat,175,215,CONTINUOUS,InterPro API,2026-10-26
+WIPI1,WIPI,Q5MNZ9,446,IPR001680,WD40 repeat,repeat,218,260,CONTINUOUS,InterPro API,2026-10-26
+WIPI2,WIPI,Q9Y4P8,454,IPR001680,WD40 repeat,repeat,191,231,CONTINUOUS,InterPro API,2026-10-26
+WIPI2,WIPI,Q9Y4P8,454,IPR001680,WD40 repeat,repeat,234,276,CONTINUOUS,InterPro API,2026-10-26
+WIPI2,WIPI,Q9Y4P8,454,IPR001680,WD40 repeat,repeat,316,358,CONTINUOUS,InterPro API,2026-10-26
+SNX30,Sorting nexins,Q5VWJ9,437,IPR001683,Phox homology,domain,86,210,CONTINUOUS,InterPro API,2026-10-26
+SNX30,Sorting nexins,Q5VWJ9,437,IPR004148,BAR domain,domain,295,428,CONTINUOUS,InterPro API,2026-10-26
+SNX30,Sorting nexins,Q5VWJ9,437,IPR028649,"Sorting nexin-30, BAR domain",domain,190,429,CONTINUOUS,InterPro API,2026-10-26
+SNX4,Sorting nexins,O95219,450,IPR001683,Phox homology,domain,56,187,CONTINUOUS,InterPro API,2026-10-26
+SNX4,Sorting nexins,O95219,450,IPR034902,"Sorting nexin 4, PX domain",domain,58,184,CONTINUOUS,InterPro API,2026-10-26
+SNX4,Sorting nexins,O95219,450,IPR037430,"Sorting nexin-4, BAR domain",domain,205,448,CONTINUOUS,InterPro API,2026-10-26
+ATG101,Singleton in set,Q9BSB4,218,IPR012445,Autophagy-related protein 101,family,1,217,CONTINUOUS,InterPro API,2026-10-26

@@ -161,7 +161,7 @@
       </div>
     </div>
 
-
+    <HCCStaticResults />
 
     <!-- 图片放大浮窗 -->
     <div v-if="viewerVisible" class="image-viewer-mask" @click="closeImageViewer">
@@ -194,9 +194,11 @@
 
 <script>
 import axios from 'axios'
+import HCCStaticResults from './HCCStaticResults.vue'
 
 export default {
   name: 'MolecularOverview',
+  components: { HCCStaticResults },
   data() {
     return {
       // 结构化图片配置 - 对应5类图片

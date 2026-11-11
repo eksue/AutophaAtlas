@@ -121,16 +121,20 @@
     <div v-else class="empty-note">
       Upon searching, the protein sequences of this gene in various species are shown herein.
     </div>
+
+    <ATGFamilyResults />
+
   </div>
 </template>
 
 <script>
 import axios from "axios";
 import EvolutionRadial from "../evolution/evolution1.vue";
+import ATGFamilyResults from "./ATGFamilyResults.vue";
 
 export default {
   name: "evolutionIndex",
-  components: { EvolutionRadial },
+  components: { EvolutionRadial, ATGFamilyResults },
 
   data() {
     return {
